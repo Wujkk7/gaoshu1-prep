@@ -1,0 +1,2342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>高数一备考 · 2027.01.14 冲刺</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="高数一备考" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#4f46e5" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAKlklEQVR4nO2dzXMURRjGe1N7lQFExT/AP0JLyCYkWSAJXgQlfkJAq6zypAet0pNWcdHyYEmVX8RPENSDJFGWhBBilXLnyFlBjcFZr1bFQ+gwzPbOTH9Nf7zPr6orQIaet6efp9/untmdxmNjv60zAIjShPoBZQZcBwCAS2AAQBoYAJAGBgCkabKG6xAAcAcyACANDABIAwMA0uBGGCANFsGANJgCAdI0GVIAIEzTdQAqnP/pwbbrGICYA/tudFzHIENjcu/vXq+DIfbw8dkUXhoAoo8X38zQmNznjwHO/wjhU+HAfj+M4IUBZIXvy8UDvYTWl04NUPViub5IQB3f+7gx4cgAsyUXZhKijw4f+9yJAYouBIQfPz71f2Nif30GmJ0vaPg4hE8NH/RQmwH6NRbCBy61UcuzQBA/KKKfDooyhCmsGwDiB1VwZYLGxP4b1qZAs/M7e4KfHL8J4YNC6tSNtQwA8QNVRDoR6ckEA6zBmJWSY3LiZsfauVCiK5MTgsHSwnkG1hljpsvsXK9bbZwHJe6SZ3ZuZ9v0OYxPgeYE4p8QuRmAEkS6EelLB6MGgPiBaWybwOo2KMQPTGBTR8YWwUJXerCYQomk5Jib29k2Ua+1DDAxidEfmMOWnowYYG7Wzh4tAEWY0J2VDIDRH9jAhq60DYDRH7hEV3/GMwBGf2AT0/pqrjcES2wNTNcHQBk6mtPKAPPnH8D0BzhHR4dGp0DjB/7A9AdYx6TO8O3QgDQwACCN2RdkYP0LXKGoPeUMMP/D3QuP8ccw/wf1kddbXo9VwRQIkAYGAKQJ8g0xZbz59v3z2b+/9caf465iAX5j7DWppuqxgc+xAXOo9LO5XSCfd4B8jg2YQ6GfsQYApDH4mlSfh1mfYwPmkO9nZABAGhgAkAaLYBAPWAQDIAcMAEiDG2EgGlT6GRkAkAYGAKTBLhCIB+wCASAHDABIg2eBQETgWSAApMAi2ACzLz/S82+T7/9i96SgF4V+jvIjkXUhEn7+dzCC3+BOcEUufH9fyv/83/JDSdX/x40wASNYB3eCDcNFryr+LHMF2QK4A1MgAVnBZ/8M4gMZIEeR4FVHfw6ygH9gF+g2F76rZ6TnBtv7+F9aZgICsAskT1Xh647+2XqarespPy+M4BbSU6C6Rn3fY6AMWQP4JDyfYqEGSQP4KDgfY6KAsbdE+vx2yGxsnW93eCu0C9/dl7YPrmJNoIiKBkllAB3xN1vXjRinrB6fDRojZAwQkrBCijV0SBhAV1Dtg6tJ++BqMv7Br1pxyGQRmKAeSBhAFS5803WarA/oAQP0oZ9QVbNAs3U9bR9cTWRGdmQB+9B4FEKS9qHVpKg94yc3TDD/0sOldfFj2Uk58XM63+5I24eQNSqBRyH0kRFbkRE2hZ+ru3MOo7pPwAAZVEdakdiLziFrgs45ZAFbRLcGUB1h6xSYyrmQOewwsM42PkomW/Ko1mO6jCmIa+zQahJCnJ1zO1LX19enkkeljugWwRfP7kivXhNdngI8ib2MsSeKF+fkof7ViBfPyk8Txp5wN7cWnbsoHpX2gWIGNmyjUvKo1mOmqIn/78R13BsxsM2fZe3Y+L3bmP0peeTriCIDXDx7r6L4/UA2FpX2AjHBGyB08XNk2wETmCFoA8Qifsb8jSt2BhxOv7TL2JPVRDP25N/J5rGup60S7Slr38Wz96auY3Za8ijUEXYG+KZaBuDHVTWMa7hhq7Sv6jUAYoI1gGzHhyIUblKZeENpm48E+eW4CwodPhrI6M+YfPtCaptNVDQYbAaQITSBiOItaoPKgAA2CG4RXNbZo4cFQnG9WFMovB38Z1m7F74huCDOo1BHUBlg4Uz5SFflmFAQmhkYJRgDxCRsGWTaTfUa6RCMAaiOhvl2l10HmECOYB6GK+rY0cNrJeZwPVnVK7x9o4fXkmoCdx9zPUW/3UFkgIUz2ws7nf++3AhhU3YdZI8DoewCVaXB2OiUwASuByoL10DYzgwLZ7bHvyuUR6GOID4SWZWF09vTumOrq4zcFvzI1FoyMrWWLJwuHuVHptZq/5hn3SWPSh1BfCvESMFot5gRQtFxMTAytZYslgifs3h6exr79TBBEGuAIrIjo+tYfKOqWSgTvAEYoyV+Sm2tgzAWwTHFZqCMPFXdBIunI14M51GoI4oMQJ0yQyx+jalQP2CAQOGiH3lqLYHA1YEBAqeq+GESMTAAIWCCXmCAgMlOg2SOB3cg95rU2Njz9K3kUoWRnR+35+lb0ZoAr0kFfbn01bY0+xNsAANEQMyjum1ggEiQMQGywB1gAKLABBvgUYiIyp5n5KZCl77aFvZjEnkU6kAGAKSBAQBpYIDIkJ4GfUl7LRDERyJjiq2OMvzMrWS4ghH4Ma7jddnPyACRslRhZOfHVDk2VrALFGkZflZuKrT0ZYA7QnkU6gjmi7Hiia2+MvzsP1ImcB2vi37GFAhssvTF1tR1DHUDA0SObBagZgIYAPRAyQRYBBMow8/JrgXcx1xXPyMDANLAAESQzQJLn9OYBuFOMKEy9Nw/yZCEEZY+35q6jtl2PyMDEOOy5Mgue3xoePft0CdeTeZDqDNUrl4TjZ3FnHi1ctKoxOvvpONGK9SgKVxNq2CqHhA/trSiUC+mQIA0MAAgTdNcPjJTz+vvdrXnhyde2XLXnN9EnTFy+bNEeoE79HxqYEHgzxwIGYAwKmJWMY3P4FEI4mXoiKIJPIi9B4U6kAEAGzqSJrJGuDwTRybAnWAUts7UBH15JnF6pziPSh3IAIAxxlhLYSrEGGPLgWcCGABsomKC1pE0CdkEygZoHUk72b8vzyRt/XBAaHDx122CvN7yeqyK+i6QoVW4r7sDVEvrqPo+//JMki7P1LRDlEexHkyBQA86JmCMseVT4UyJvHsa1ASvvYc7v7q0jqaJjpCXTyWprpHqwGgGWD6FdUBM6AjYpvhN6kzLAK2jagsPEA4qQq575NfRobG3RHJifiMjVQanu8mVT7dUmg4NTncTVrMGdDRnfBF85dMtmAZFyOB0t3RUr3KMLqb1pW2AwekupkFEKBJ4HeLvc14t/VnZBkUWiJfB6W6SF3td4rehKyMGQBagBxe9q5H/9rm1dWftRhiyQPzUKX5betJ7FCJTBo8J3OjBrX2USEqOwWPdjol6rT4KceUTZAGgj00dGTWAKAvABEAHkX6Esw1FjGcAmACYwrb4GdP4SGRR2S0I0vVH/lDCK3l2H+t2TJ/D2CK4bNGy8smWtvOFFEowZUU0a7BwHmuL4N3He7PAyseYCoFyRDoR6ckEjV3HuqJsY4yVj+8Rin738X9x8wzchQutWP9EWL/g+zUW0MTVQFnLRyJhAlCEy1mC9SlQliLBY0pEDx/00Nh1vD4DcFY+Kmj4CzBC7PjU/04MwFjxRWAMRogRH/u88agjAzDG2M8lF4SzC2YIFt/72KkBOFUvEgeG8JfQ+tILA3BkLx4IF9fC5zQefcEfA3B+/hBGiJVdL/ohfI6XBsgCM4SPb6LP4r0BRMAU/uKz2EUEaQAATGHwNakAhAe+Hh2QpokEACjTxAIAUAZTIEAaGACQBgYApMEiGJAGGQCQBgYApIEBAGlgAECa/wGf9m0450O+3QAAAABJRU5ErkJggg==" />
+  <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIumrmOetieaVsOWtpu+8iOS4gO+8iTIz5aSp5aSH6ICD5bCP56iL5bqPIiwgInNob3J0X25hbWUiOiAi6auY5pWw5LiA5aSH6ICDIiwgImRlc2NyaXB0aW9uIjogIumrmOetieaVsOWtpuS4gOWkh+iAg++8muavj+aXpeeci+ivvuOAgeavj+aXpeaJk+WNoeOAgeavj+aXpTIw6aKY5LiO6ZSZ6aKY5YiG5p6QIiwgInN0YXJ0X3VybCI6ICIuLyIsICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLCAiYmFja2dyb3VuZF9jb2xvciI6ICIjZjhmYWZjIiwgInRoZW1lX2NvbG9yIjogIiM0ZjQ2ZTUiLCAiaWNvbnMiOiBbeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFNQUFBQURBQ0FZQUFBQlMzR3dIQUFBS2xrbEVRVlI0bk8yZHpYTVVSUmpHZTFON2xRRkV4VC9BUDBKTHlDWWtXU0FKWGdRbGZrSkFxNnp5cEFldDBwTldjZEh5WUVtVlg4UlBFTlNESkZHV2hCQmlsWExueUZsQmpjRlpyMWJGUStnd3pQYk9USDlOZjd6UHI2b3JRSWFldDZlZnA5L3VudG1keG1OanY2MHpBSWpTaFBvQlpRWmNCd0NBUzJBQVFCb1lBSkFHQmdDa2FiS0c2eEFBY0FjeUFDQU5EQUJJQXdNQTB1QkdHQ0FORnNHQU5KZ0NBZEkwR1ZJQUlFelRkUUFxblAvcHdiYnJHSUNZQS90dWRGekhJRU5qY3UvdlhxK0RJZmJ3OGRrVVhob0FvbzhYMzh6UW1Oem5qd0hPL3dqaFUrSEFmaitNNElVQlpJWHZ5OFVEdllUV2wwNE5VUFZpdWI1SVFCM2YrN2d4NGNnQXN5VVhaaEtpanc0Zis5eUpBWW91QklRZlB6NzFmMk5pZjMwR21KMHZhUGc0aEU4TkgvUlFtd0g2TlJiQ0J5NjFVY3V6UUJBL0tLS2ZEb295aENtc0d3RGlCMVZ3WllMR3hQNGIxcVpBcy9NN2U0S2ZITDhKNFlOQzZ0U050UXdBOFFOVlJEb1I2Y2tFQTZ6Qm1KV1NZM0xpWnNmYXVWQ2lLNU1UZ3NIU3dua0cxaGxqcHN2c1hLOWJiWndISmU2U1ozWnVaOXYwT1l4UGdlWUU0cDhRdVJtQUVrUzZFZWxMQjZNR2dQaUJhV3lid09vMktNUVBUR0JUUjhZV3dVSlhlckNZUW9tazVKaWIyOWsyVWErMUREQXhpZEVmbU1PV25vd1lZRzdXemg0dEFFV1kwSjJWRElEUkg5akFocTYwRFlEUkg3aEVWMy9HTXdCR2YyQVQwL3BxcmpjRVMyd05UTmNIUUJrNm10UEtBUFBuSDhEMEJ6aEhSNGRHcDBEakIvN0E5QWRZeDZUTzhPM1FnRFF3QUNDTjJSZGtZUDBMWEtHb1BlVU1NUC9EM1F1UDhjY3cvd2Yxa2RkYlhvOVZ3UlFJa0FZR0FLUUo4ZzB4WmJ6NTl2M3oyYisvOWNhZjQ2NWlBWDVqN0RXcHB1cXhnYyt4QVhPbzlMTzVYU0NmZDRCOGpnMllRNkdmc1FZQXBESDRtbFNmaDFtZll3UG1rTzluWkFCQUdoZ0FrQWFMWUJBUFdBUURJQWNNQUVpREcyRWdHbFQ2R1JrQWtBWUdBS1RCTGhDSUIrd0NBU0FIREFCSWcyZUJRRVRnV1NBQXBNQWkyQUN6THovUzgyK1Q3LzlpOTZTZ0Y0Vitqdklqa1hVaEVuNytkekNDMytCT2NFVXVmSDlmeXYvODMvSkRTZFgveDQwd0FTTllCM2VDRGNORnJ5citMSE1GMlFLNEExTWdBVm5CWi84TTRnTVpJRWVSNEZWSGZ3NnlnSDlnRitnMkY3NnJaNlRuQnR2NytGOWFaZ0lDc0Fza1QxWGg2NDcrMlhxYXJlc3BQeStNNEJiU1U2QzZSbjNmWTZBTVdRUDRKRHlmWXFFR1NRUDRLRGdmWTZLQXNiZEUrdngyeUd4c25XOTNlQ3UwQzkvZGw3WVBybUpOb0lpS0JrbGxBQjN4TjF2WGpSaW5yQjZmRFJvalpBd1FrckJDaWpWMFNCaEFWMUR0ZzZ0SisrQnFNdjdCcjFweHlHUVJtS0FlU0JoQUZTNTgwM1dhckEvb0FRUDBvWjlRVmJOQXMzVTliUjljVFdSR2RtUUIrOUI0RkVLUzlxSFZwS2c5NHljM1RERC8wc09sZGZGajJVazU4WE02Mys1STI0ZVFOU3FCUnlIMGtSRmJrUkUyaForcnUzTU9vN3BQd0FBWlZFZGFrZGlMemlGcmdzNDVaQUZiUkxjR1VCMWg2eFNZeXJtUU9ld3dzTTQyUGtvbVcvS28xbU82akNtSWErelFhaEpDbkoxek8xTFgxOWVua2tlbGp1Z1d3UmZQN2tpdlhoTmRuZ0k4aWIyTXNTZUtGK2Zrb2Y3VmlCZlB5azhUeHA1d043Y1duYnNvSHBYMmdXSUdObXlqVXZLbzFtT21xSW4vNzhSMTNCc3hzTTJmWmUzWStMM2JtUDBwZWVUcmlDSURYRHg3cjZMNC9VQTJGcFgyQWpIQkd5QjA4WE5rMndFVG1DRm9BOFFpZnNiOGpTdDJCaHhPdjdUTDJKUFZSRFAyNU4vSjVyR3VwNjBTN1NscjM4V3o5NmF1WTNaYThpalVFWFlHK0taYUJ1REhWVFdNYTdoaHE3U3Y2alVBWW9JMWdHekhoeUlVYmxLWmVFTnBtNDhFK2VXNEN3b2RQaHJJNk0rWWZQdENhcHROVkRRWWJBYVFJVFNCaU9JdGFvUEtnQUEyQ0c0UlhOYlpvNGNGUW5HOVdGTW92QjM4WjFtN0Y3NGh1Q0RPbzFCSFVCbGc0VXo1U0ZmbG1GQVFtaGtZSlJnRHhDUnNHV1RhVGZVYTZSQ01BYWlPaHZsMmwxMEhtRUNPWUI2R0srclkwY05ySmVad1BWblZLN3g5bzRmWGttb0NkeDl6UFVXLzNVRmtnSVV6MndzN25mKyszQWhoVTNZZFpJOERvZXdDVmFYQjJPaVV3QVN1QnlvTDEwRFl6Z3dMWjdiSHZ5dVVSNkdPSUQ0U1daV0YwOXZUdW1PcnE0emNGdnpJMUZveU1yV1dMSnd1SHVWSHB0WnEvNWhuM1NXUFNoMUJmQ3ZFU01Gb3Q1Z1JRdEZ4TVRBeXRaWXNsZ2lmczNoNmV4cjc5VEJCRUd1QUlySWpvK3RZZktPcVdTZ1R2QUVZb3lWK1NtMnRnekFXd1RIRlpxQ01QRlhkQkl1bkkxNE01MUdvSTRvTVFKMHlReXgramFsUVAyQ0FRT0dpSDNscUxZSEExWUVCQXFlcStHRVNNVEFBSVdDQ1htQ0FnTWxPZzJTT0IzY2c5NXJVMk5qejlLM2tVb1dSblIrMzUrbGIwWm9BcjBrRmZibjAxYlkwK3hOc0FBTkVRTXlqdW0xZ2dFaVFNUUd5d0IxZ0FLTEFCQnZnVVlpSXlwNW41S1pDbDc3YUZ2WmpFbmtVNmtBR0FLU0JBUUJwWUlESWtKNEdmVWw3TFJERVJ5SmppcTJPTXZ6TXJXUzRnaEg0TWE3amRkblB5QUNSc2xSaFpPZkhWRGsyVnJBTEZHa1pmbFp1S3JUMFpZQTdRbmtVNmdqbWk3SGlpYTIrTXZ6c1AxSW1jQjJ2aTM3R0ZBaHNzdlRGMXRSMURIVURBMFNPYkJhZ1pnSVlBUFJBeVFSWUJCTW93OC9KcmdYY3gxeFhQeU1EQU5MQUFFU1F6UUpMbjlPWUJ1Rk9NS0V5OU53L3laQ0VFWlkrMzVxNmp0bDJQeU1ERU9PeTVNZ3VlM3hvZVBmdDBDZGVUZVpEcUROVXJsNFRqWjNGbkhpMWN0S294T3Z2cE9OR0s5U2dLVnhOcTJDcUhoQS90clNpVUMrbVFJQTBNQUFnVGROY1BqSlR6K3Z2ZHJYbmh5ZGUyWExYbk45RW5URnkrYk5FZW9FNzlIeHFZRUhnenh3SUdZQXdLbUpXTVkzUDRGRUk0bVhvaUtJSlBJaTlCNFU2a0FFQUd6cVNKckpHdUR3VFJ5YkFuV0FVdHM3VUJIMTVKbkY2cHppUFNoM0lBSUF4eGxoTFlTckVHR1BMZ1djQ0dBQnNvbUtDMXBFMENka0V5Z1pvSFVrNzJiOHZ6eVJ0L1hCQWFIRHgxMjJDdk43eWVxeUsraTZRb1ZXNHI3c0RWRXZycVBvKy8vSk1raTdQMUxSRGxFZXhIa3lCUUE4NkptQ01zZVZUNFV5SnZIc2ExQVN2dlljN3Y3cTBqcWFKanBDWFR5V3BycEhxd0dnR1dENkZkVUJNNkFqWXB2aE42a3pMQUsyamFnc1BFQTRxUXE1NzVOZlJvYkczUkhKaWZpTWpWUWFudThtVlQ3ZFVtZzROVG5jVFZyTUdkRFJuZkJGODVkTXRtQVpGeU9CMHQzUlVyM0tNTHFiMXBXMkF3ZWt1cGtGRUtCSjRIZUx2YzE0dC9WblpCa1VXaUpmQjZXNlNGM3RkNHJlaEt5TUdRQmFnQnhlOXE1SC85cm0xZFdmdFJoaXlRUHpVS1g1YmV0SjdGQ0pUQm84SjNPakJyWDJVU0VxT3dXUGRqb2w2clQ0S2NlVVRaQUdnajAwZEdUV0FLQXZBQkVBSGtYNkVzdzFGakdjQW1BQ1l3cmI0R2RQNFNHUlIyUzBJMHZWSC9sRENLM2wySCt0MlRKL0QyQ0s0Yk5HeThzbVd0dk9GRkVvd1pVVTBhN0J3SG11TDROM0hlN1BBeXNlWUNvRnlSRG9SNmNrRWpWM0h1cUpzWTR5VmorOFJpbjczOFg5eDh3emNoUXV0V1A5RVdML2crelVXME1UVlFGbkxSeUpoQWxDRXkxbUM5U2xRbGlMQlkwcEVEeC8wME5oMXZENERjRlkrS21qNEN6QkM3UGpVLzA0TXdGanhSV0FNUm9nUkgvdTg4YWdqQXpERzJNOGxGNFN6QzJZSUZ0LzcyS2tCT0ZVdkVnZUc4SmZRK3RJTEEzQmtMeDRJRjlmQzV6UWVmY0VmQTNCKy9oQkdpSlZkTC9vaGZJNlhCc2dDTTRTUGI2TFA0cjBCUk1BVS91S3oyRVVFYVFBQVRHSHdOYWtBaEFlK0hoMlFwb2tFQUNqVHhBSUFVQVpUSUVBYUdBQ1FCZ1lBcE1FaUdKQUdHUUNRQmdZQXBJRUJBR2xnQUVDYS93R2Y5bTA0NTBPKzNRQUFBQUJKUlU1RXJrSmdnZz09IiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifV19" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .math-expr {
+      font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+      letter-spacing: 0.01em;
+    }
+    .tab-btn.active {
+      background-color: #4f46e5;
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(79, 70, 229, 0.25);
+    }
+    .day-pill.active {
+      background-color: #4f46e5;
+      color: #ffffff;
+      border-color: #4f46e5;
+    }
+    .custom-scroll::-webkit-scrollbar {
+      height: 6px;
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in {
+      animation: fadeIn 0.2s ease-out;
+    }
+    .safe-bottom {
+      padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+    }
+    .mobile-tab-btn.active {
+      color: #4f46e5;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed top-4 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Data Backup / Restore Modal -->
+  <div id="backup-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4">
+    <div class="bg-white rounded-2xl shadow-xl max-w-lg w-full p-6 fade-in">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+          <i data-lucide="database" class="w-5 h-5 text-indigo-600"></i>
+          学习数据备份与恢复
+        </h3>
+        <button id="close-backup-modal" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <p class="text-sm text-slate-600 mb-3">所有看课进度、自定义时长、每日打卡、刷题与错题记录均自动保存在当前浏览器本地。可导出 JSON 备份或粘贴恢复：</p>
+      <textarea id="backup-json-area" rows="6" class="w-full rounded-xl border border-slate-300 p-3 text-xs font-mono bg-slate-50 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="点击“导出当前数据”生成 JSON，或粘贴备份 JSON 后点击“导入恢复”"></textarea>
+      <div class="flex flex-wrap gap-2 mt-4 justify-end">
+        <button id="btn-export-json" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-medium flex items-center gap-1.5">
+          <i data-lucide="copy" class="w-4 h-4"></i> 导出并复制
+        </button>
+        <button id="btn-import-json" class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium flex items-center gap-1.5">
+          <i data-lucide="upload" class="w-4 h-4"></i> 导入恢复
+        </button>
+        <button id="btn-reset-confirm-toggle" class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 text-sm font-medium">
+          清空重置
+        </button>
+      </div>
+      <div id="reset-confirm-box" class="hidden mt-3 p-3 rounded-xl bg-rose-50 border border-rose-200 flex items-center justify-between gap-2">
+        <span class="text-xs text-rose-700 font-medium">确定清空所有进度、打卡与错题记录吗？此操作不可撤销。</span>
+        <div class="flex gap-2 shrink-0">
+          <button id="btn-reset-cancel" class="px-2.5 py-1 rounded-lg bg-white text-slate-600 text-xs border border-slate-200">取消</button>
+          <button id="btn-reset-execute" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white text-xs font-medium">确认清空</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add to Home Screen Modal -->
+  <div id="a2hs-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4">
+    <div class="bg-white rounded-2xl shadow-xl max-w-md w-full p-6 fade-in">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
+          <i data-lucide="smartphone" class="w-5 h-5 text-indigo-600"></i>
+          保存到手机主屏幕（像小程序一样使用）
+        </h3>
+        <button id="close-a2hs-modal" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="space-y-3 text-sm text-slate-600">
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="font-bold text-slate-900 mb-1">iPhone（Safari 浏览器）</div>
+          <p class="text-xs leading-relaxed">1. 点击底部工具栏的<strong>「分享」</strong>图标（方框带向上箭头）。<br>2. 向下滑点击<strong>「添加到主屏幕」</strong>，确认名称“高数一备考”后点右上角<strong>「添加」</strong>即可全屏运行。</p>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="font-bold text-slate-900 mb-1">Android（Chrome / Edge / 系统浏览器）</div>
+          <p class="text-xs leading-relaxed">1. 点击右上角<strong>「⋮」菜单</strong>。<br>2. 选择<strong>「添加到主屏幕」</strong>或<strong>「安装应用」</strong>即可在桌面生成独立图标。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Header & Exam Countdown -->
+  <header class="bg-gradient-to-r from-indigo-700 via-indigo-600 to-blue-600 text-white shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-4">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="px-2.5 py-0.5 rounded-full bg-white/20 text-xs font-semibold tracking-wide">高等数学（一）备考冲刺</span>
+            <span class="text-xs text-indigo-100">考试日：2027年1月14日 下午 14:00</span>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-bold mt-1.5 flex items-center gap-2">
+            <i data-lucide="graduation-cap" class="w-6 h-6 shrink-0"></i>
+            高数一 23 天冲刺备考小程序
+          </h1>
+          <div class="flex flex-wrap items-center gap-3 mt-2 text-xs text-indigo-100">
+            <a href="https://pan.quark.cn/s/555a3d6bb699" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 transition font-medium text-white">
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              打开夸克网盘：MOOC 20小时精通高数上
+            </a>
+            <button id="open-backup-modal" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 transition text-white">
+              <i data-lucide="database" class="w-3.5 h-3.5"></i>
+              备份/恢复
+            </button>
+            <button id="open-a2hs-modal" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 transition text-white">
+              <i data-lucide="smartphone" class="w-3.5 h-3.5"></i>
+              添加到手机主页
+            </button>
+          </div>
+        </div>
+
+        <!-- Countdown Box -->
+        <div class="bg-white/15 backdrop-blur-sm rounded-2xl px-4 py-3 border border-white/20 shrink-0">
+          <div class="text-[11px] uppercase tracking-wider text-indigo-100 mb-1 flex items-center justify-between gap-4">
+            <span>距离考试还剩</span>
+            <span id="today-date-label" class="font-medium text-white">2026-12-22</span>
+          </div>
+          <div class="flex items-baseline gap-2.5">
+            <div class="text-center">
+              <span id="cd-days" class="text-2xl sm:text-3xl font-bold tabular-nums">--</span>
+              <span class="text-xs text-indigo-100 ml-0.5">天</span>
+            </div>
+            <div class="text-center">
+              <span id="cd-hours" class="text-xl sm:text-2xl font-semibold tabular-nums">--</span>
+              <span class="text-xs text-indigo-100 ml-0.5">时</span>
+            </div>
+            <div class="text-center">
+              <span id="cd-mins" class="text-xl sm:text-2xl font-semibold tabular-nums">--</span>
+              <span class="text-xs text-indigo-100 ml-0.5">分</span>
+            </div>
+            <div class="text-center">
+              <span id="cd-secs" class="text-xl sm:text-2xl font-semibold tabular-nums">--</span>
+              <span class="text-xs text-indigo-100 ml-0.5">秒</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-4">
+        <div class="bg-white/10 rounded-xl px-3.5 py-2.5 border border-white/15">
+          <div class="text-xs text-indigo-100">网课进度</div>
+          <div class="text-lg font-bold mt-0.5 tabular-nums" id="kpi-course-progress">0 / 70 节</div>
+        </div>
+        <div class="bg-white/10 rounded-xl px-3.5 py-2.5 border border-white/15">
+          <div class="text-xs text-indigo-100">累计打卡</div>
+          <div class="text-lg font-bold mt-0.5 tabular-nums" id="kpi-checkin-days">0 天</div>
+        </div>
+        <div class="bg-white/10 rounded-xl px-3.5 py-2.5 border border-white/15">
+          <div class="text-xs text-indigo-100">今日 20 题</div>
+          <div class="text-lg font-bold mt-0.5 tabular-nums" id="kpi-quiz-progress">0 / 20 题</div>
+        </div>
+        <div class="bg-white/10 rounded-xl px-3.5 py-2.5 border border-white/15">
+          <div class="text-xs text-indigo-100">待攻克错题</div>
+          <div class="text-lg font-bold mt-0.5 tabular-nums" id="kpi-mistake-count">0 题</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Tabs -->
+  <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center gap-2 overflow-x-auto custom-scroll">
+      <button data-tab="courses" class="tab-btn active shrink-0 px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition flex items-center gap-1.5">
+        <i data-lucide="play-circle" class="w-4 h-4"></i> 每日看课
+      </button>
+      <button data-tab="checkin" class="tab-btn shrink-0 px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition flex items-center gap-1.5">
+        <i data-lucide="calendar-check" class="w-4 h-4"></i> 每日打卡
+      </button>
+      <button data-tab="quiz" class="tab-btn shrink-0 px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition flex items-center gap-1.5">
+        <i data-lucide="file-check-2" class="w-4 h-4"></i> 每日二十题
+      </button>
+      <button data-tab="mistakes" class="tab-btn shrink-0 px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100 transition flex items-center gap-1.5">
+        <i data-lucide="book-x" class="w-4 h-4"></i> 错题集与分析
+        <span id="nav-mistake-badge" class="hidden ml-1 px-1.5 py-0.5 text-[11px] rounded-full bg-rose-500 text-white font-bold">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl w-full mx-auto px-4 py-6 flex-1">
+
+    <!-- ==================== TAB 1: 每日看课 ==================== -->
+    <section id="panel-courses" class="tab-panel space-y-5 fade-in">
+      <!-- Info Banner about Quark Pan metadata -->
+      <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-start gap-2.5 text-sm text-amber-900">
+          <i data-lucide="info" class="w-5 h-5 text-amber-600 shrink-0 mt-0.5"></i>
+          <div>
+            <span class="font-semibold">已读取夸克网盘「MOOC 20小时精通高数上」全部 4 章、73 节视频：</span>
+            夸克网盘网页端分享页仅显示文件大小（共约 14.3GB）不显示播放时长，每节课已保留精确文件大小（MB），你也可在右侧输入框随时记录实际播放时长（分钟）。
+          </div>
+        </div>
+        <label class="inline-flex items-center gap-2 shrink-0 cursor-pointer bg-white px-3 py-2 rounded-xl border border-amber-200 text-xs font-medium text-slate-700 select-none">
+          <input id="toggle-hide-non-math1" type="checkbox" checked class="rounded text-indigo-600 focus:ring-indigo-500 w-4 h-4" />
+          过滤“数一不用看”(3节)
+        </label>
+      </div>
+
+      <!-- Course Controls -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="inline-flex rounded-xl bg-slate-200/70 p-1 w-fit">
+          <button id="view-schedule-btn" class="px-3.5 py-1.5 rounded-lg text-sm font-semibold bg-white text-indigo-700 shadow-sm transition">
+            23天每日排课
+          </button>
+          <button id="view-chapter-btn" class="px-3.5 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition">
+            按章节目录
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="relative flex-1 sm:w-60">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+            <input id="course-search-input" type="text" placeholder="搜索视频名称或知识点..." class="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <select id="course-status-filter" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="all">全部状态</option>
+            <option value="todo">未看完</option>
+            <option value="done">已看完</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Chapter Progress Overview -->
+      <div id="chapter-progress-cards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+
+      <!-- Day Selector Bar (Visible in Schedule View) -->
+      <div id="schedule-day-bar" class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-sm font-bold text-slate-800 flex items-center gap-1.5">
+            <i data-lucide="calendar-days" class="w-4 h-4 text-indigo-600"></i>
+            备考日程（2026-12-22 至 2027-01-13）
+          </h2>
+          <span id="selected-day-summary" class="text-xs text-slate-500">Day 1 · 2026-12-22</span>
+        </div>
+        <div id="day-pills-container" class="flex gap-2 overflow-x-auto pb-2 custom-scroll"></div>
+      </div>
+
+      <!-- Course List Container -->
+      <div id="course-list-container" class="space-y-3"></div>
+    </section>
+
+    <!-- ==================== TAB 2: 每日打卡 ==================== -->
+    <section id="panel-checkin" class="tab-panel hidden space-y-5 fade-in">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <!-- Left: Today's Check-in Card -->
+        <div class="lg:col-span-1 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="text-base font-bold text-slate-900 flex items-center gap-2">
+                <i data-lucide="flame" class="w-5 h-5 text-orange-500"></i>
+                今日备考打卡
+              </h2>
+              <span id="checkin-streak-badge" class="px-2.5 py-1 rounded-full bg-orange-50 text-orange-700 text-xs font-semibold border border-orange-200">连续 0 天</span>
+            </div>
+
+            <div class="space-y-2.5 mb-4">
+              <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-100">
+                <div class="flex items-center gap-2 text-sm text-slate-700">
+                  <i data-lucide="play-circle" class="w-4 h-4 text-indigo-600"></i>
+                  <span>今日看课进度</span>
+                </div>
+                <span id="ci-course-stat" class="text-sm font-bold text-indigo-600">0 节</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-100">
+                <div class="flex items-center gap-2 text-sm text-slate-700">
+                  <i data-lucide="file-check-2" class="w-4 h-4 text-emerald-600"></i>
+                  <span>今日 20 题进度</span>
+                </div>
+                <span id="ci-quiz-stat" class="text-sm font-bold text-emerald-600">0 / 20 题</span>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label class="block text-xs font-semibold text-slate-600 mb-2">今日学习状态</label>
+              <div id="mood-selector" class="grid grid-cols-3 gap-2">
+                <button type="button" data-mood="高效" class="mood-btn px-2 py-2 rounded-xl border border-indigo-600 bg-indigo-50 text-indigo-700 text-xs font-semibold transition">🚀 高效</button>
+                <button type="button" data-mood="正常" class="mood-btn px-2 py-2 rounded-xl border border-slate-200 bg-white text-slate-600 text-xs font-semibold hover:bg-slate-50 transition">✅ 正常</button>
+                <button type="button" data-mood="吃力" class="mood-btn px-2 py-2 rounded-xl border border-slate-200 bg-white text-slate-600 text-xs font-semibold hover:bg-slate-50 transition">💪 吃力</button>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label for="checkin-note-input" class="block text-xs font-semibold text-slate-600 mb-1.5">今日复盘笔记（选填）</label>
+              <textarea id="checkin-note-input" rows="3" placeholder="记录今天攻克的公式、易错点或明日提醒..." class="w-full rounded-xl border border-slate-200 p-3 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+            </div>
+          </div>
+
+          <button id="btn-submit-checkin" class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-sm transition flex items-center justify-center gap-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+            <span id="btn-checkin-text">完成今日打卡</span>
+          </button>
+        </div>
+
+        <!-- Right: 24-Day Exam Sprint Calendar -->
+        <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h2 class="text-base font-bold text-slate-900 flex items-center gap-2">
+              <i data-lucide="calendar" class="w-5 h-5 text-indigo-600"></i>
+              备考冲刺打卡日历（12.22 — 01.14）
+            </h2>
+            <div class="flex items-center gap-3 text-xs text-slate-500">
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block"></span>已打卡</span>
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-indigo-500 inline-block"></span>今天</span>
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block"></span>考试日</span>
+            </div>
+          </div>
+          <div id="checkin-calendar-grid" class="grid grid-cols-4 sm:grid-cols-6 gap-2.5"></div>
+
+          <!-- Check-in History Log -->
+          <div class="mt-6 pt-5 border-t border-slate-100">
+            <h3 class="text-sm font-bold text-slate-800 mb-3">打卡记录日志</h3>
+            <div id="checkin-history-list" class="space-y-2.5 max-h-64 overflow-y-auto custom-scroll pr-1"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: 每日二十题 ==================== -->
+    <section id="panel-quiz" class="tab-panel hidden space-y-5 fade-in">
+      <!-- Quiz Toolbar -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h2 id="quiz-title-heading" class="text-base font-bold text-slate-900">今日二十题（8选择 + 6填空 + 6判断）</h2>
+            <span id="quiz-mode-badge" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200">每日综合卷</span>
+          </div>
+          <p class="text-xs text-slate-500 mt-1">支持单题即时核对或整卷提交；答错题目自动加入错题集并关联对应网课。</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="quiz-chapter-select" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="daily">每日综合 20 题</option>
+            <option value="1">第一章：函数、极限与连续</option>
+            <option value="2">第二章：一元函数微分学</option>
+            <option value="3">第三章：一元函数积分学</option>
+            <option value="4">第四章：常微分方程</option>
+          </select>
+          <button id="btn-shuffle-quiz" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="shuffle" class="w-4 h-4"></i> 换一组题
+          </button>
+          <button id="btn-submit-all-quiz" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition flex items-center gap-1.5">
+            <i data-lucide="send" class="w-4 h-4"></i> 交卷评分
+          </button>
+        </div>
+      </div>
+
+      <!-- Score Banner (Visible after submit) -->
+      <div id="quiz-score-banner" class="hidden bg-gradient-to-r from-emerald-600 to-teal-600 text-white rounded-2xl p-4 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <div class="text-xs text-emerald-100">本次作答成绩</div>
+          <div class="text-2xl font-bold mt-0.5" id="quiz-score-text">0 / 20 题正确 (0%)</div>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button id="btn-goto-mistakes" class="px-3.5 py-2 rounded-xl bg-white text-emerald-700 text-sm font-semibold hover:bg-emerald-50 transition">
+            查看错题分析
+          </button>
+          <button id="btn-retry-quiz" class="px-3.5 py-2 rounded-xl bg-white/20 hover:bg-white/30 text-white text-sm font-semibold transition">
+            重新作答本组
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-4 gap-5">
+        <!-- Question Navigator -->
+        <div class="lg:col-span-1 bg-white rounded-2xl border border-slate-200 p-4 shadow-sm h-fit lg:sticky lg:top-20">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-sm font-bold text-slate-800">答题卡</h3>
+            <span id="quiz-answered-counter" class="text-xs text-slate-500">已答 0/20</span>
+          </div>
+          <div id="quiz-nav-grid" class="grid grid-cols-5 gap-2"></div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-x-3 gap-y-1.5 text-[11px] text-slate-500">
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-slate-200"></span>未答</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-indigo-500"></span>已填</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-emerald-500"></span>正确</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-rose-500"></span>错误</span>
+          </div>
+        </div>
+
+        <!-- Question Cards List -->
+        <div id="quiz-questions-container" class="lg:col-span-3 space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: 错题集与错题分析 ==================== -->
+    <section id="panel-mistakes" class="tab-panel hidden space-y-5 fade-in">
+      <!-- Analytics KPI Row -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs text-slate-500">累计收录错题</div>
+          <div id="ma-total" class="text-2xl font-bold text-slate-900 mt-1 tabular-nums">0</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs text-slate-500">待攻克错题</div>
+          <div id="ma-pending" class="text-2xl font-bold text-rose-600 mt-1 tabular-nums">0</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs text-slate-500">已掌握错题</div>
+          <div id="ma-mastered" class="text-2xl font-bold text-emerald-600 mt-1 tabular-nums">0</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs text-slate-500">最薄弱章节</div>
+          <div id="ma-weakest" class="text-base font-bold text-indigo-700 mt-1.5 truncate">暂无错题</div>
+        </div>
+      </div>
+
+      <!-- Charts & Recommendations -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <h3 class="text-sm font-bold text-slate-800 mb-3 flex items-center gap-1.5">
+            <i data-lucide="bar-chart-3" class="w-4 h-4 text-indigo-600"></i>
+            各章节错题分布
+          </h3>
+          <div class="relative h-56">
+            <canvas id="chart-chapter-mistakes"></canvas>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <h3 class="text-sm font-bold text-slate-800 mb-3 flex items-center gap-1.5">
+            <i data-lucide="pie-chart" class="w-4 h-4 text-rose-500"></i>
+            题型与错因分布
+          </h3>
+          <div class="relative h-56">
+            <canvas id="chart-type-mistakes"></canvas>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col justify-between">
+          <div>
+            <h3 class="text-sm font-bold text-slate-800 mb-3 flex items-center gap-1.5">
+              <i data-lucide="sparkles" class="w-4 h-4 text-amber-500"></i>
+              薄弱考点诊断与推荐回看
+            </h3>
+            <div id="ma-recommendations" class="space-y-2.5 text-sm text-slate-600"></div>
+          </div>
+          <button id="btn-practice-mistakes" class="mt-4 w-full py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-semibold shadow-sm transition flex items-center justify-center gap-1.5">
+            <i data-lucide="rotate-ccw" class="w-4 h-4"></i> 一键重练待攻克错题
+          </button>
+        </div>
+      </div>
+
+      <!-- Mistake Filters -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="mf-chapter" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm text-slate-700">
+            <option value="all">全部章节</option>
+            <option value="1">第一章：函数、极限、连续</option>
+            <option value="2">第二章：一元函数微分学</option>
+            <option value="3">第三章：一元函数积分学</option>
+            <option value="4">第四章：常微分方程</option>
+          </select>
+          <select id="mf-type" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm text-slate-700">
+            <option value="all">全部题型</option>
+            <option value="choice">选择题</option>
+            <option value="fill">填空题</option>
+            <option value="judge">判断题</option>
+          </select>
+          <select id="mf-status" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm text-slate-700">
+            <option value="pending">仅看待攻克</option>
+            <option value="all">全部状态</option>
+            <option value="mastered">已掌握</option>
+          </select>
+          <select id="mf-reason" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-sm text-slate-700">
+            <option value="all">全部错因</option>
+            <option value="概念不清">概念不清</option>
+            <option value="计算失误">计算失误</option>
+            <option value="公式遗忘">公式遗忘</option>
+            <option value="思路卡壳">思路卡壳</option>
+            <option value="未标注">未标注</option>
+          </select>
+        </div>
+        <span id="mf-count-label" class="text-xs text-slate-500">共 0 题</span>
+      </div>
+
+      <!-- Mistake Cards List -->
+      <div id="mistakes-list-container" class="space-y-3"></div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-4 mt-8 pb-20 sm:pb-4">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <span>高等数学（一）备考小程序 · 课程目录同步自夸克网盘「MOOC 20小时精通高数上」（共 73 节）</span>
+      <span>目标考试：2027年1月14日下午 · 坚持每天看课 + 20 题 + 复盘错题</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Fixed Bottom Navigation (Mini-Program Style) -->
+  <nav class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur border-t border-slate-200 safe-bottom">
+    <div class="grid grid-cols-4 py-1.5">
+      <button data-tab="courses" class="mobile-tab-btn active flex flex-col items-center justify-center gap-0.5 py-1 text-[11px] font-semibold text-slate-500">
+        <i data-lucide="play-circle" class="w-5 h-5"></i>
+        <span>看课</span>
+      </button>
+      <button data-tab="checkin" class="mobile-tab-btn flex flex-col items-center justify-center gap-0.5 py-1 text-[11px] font-semibold text-slate-500">
+        <i data-lucide="calendar-check" class="w-5 h-5"></i>
+        <span>打卡</span>
+      </button>
+      <button data-tab="quiz" class="mobile-tab-btn flex flex-col items-center justify-center gap-0.5 py-1 text-[11px] font-semibold text-slate-500">
+        <i data-lucide="file-check-2" class="w-5 h-5"></i>
+        <span>20题</span>
+      </button>
+      <button data-tab="mistakes" class="mobile-tab-btn flex flex-col items-center justify-center gap-0.5 py-1 text-[11px] font-semibold text-slate-500">
+        <i data-lucide="book-x" class="w-5 h-5"></i>
+        <span>错题</span>
+      </button>
+    </div>
+  </nav>
+
+  <script>
+    // =========================================================================
+    // 1. VERIFIED COURSE DATA FROM QUARK PAN (73 MP4 VIDEOS, EXACT MB SIZES)
+    // =========================================================================
+    const QUARK_URL = "https://pan.quark.cn/s/555a3d6bb699";
+    const START_DATE_STR = "2026-12-22";
+    const EXAM_DATE_ISO = "2027-01-14T14:00:00+08:00";
+
+    const CHAPTERS = {
+      1: { id: 1, name: "第一章：函数、极限、连续", short: "函数极限连续" },
+      2: { id: 2, name: "第二章：一元函数微分学", short: "一元微分学" },
+      3: { id: 3, name: "第三章：一元函数积分学", short: "一元积分学" },
+      4: { id: 4, name: "第四章：常微分方程", short: "常微分方程" }
+    };
+
+    const COURSES = [
+      // 第一章：函数、极限、连续 (22)
+      { id: "1.1.1", chapter: 1, title: "函数的单调性、周期性、奇偶性", sizeMB: 123.7 },
+      { id: "1.2.1", chapter: 1, title: "复合函数", sizeMB: 174.4 },
+      { id: "1.3.1", chapter: 1, title: "求直接代入型的极限", sizeMB: 58.9 },
+      { id: "1.4.1", chapter: 1, title: "求∞/∞型的极限", sizeMB: 266.3 },
+      { id: "1.5.1", chapter: 1, title: "用等价无穷小代换求0/0型的极限", sizeMB: 223.3 },
+      { id: "1.6.1", chapter: 1, title: "用洛必达法则求0/0型或∞/∞型的极限", sizeMB: 56.6 },
+      { id: "1.7.1", chapter: 1, title: "求∞•0型的极限", sizeMB: 100.4 },
+      { id: "1.8.1", chapter: 1, title: "求幂指函数的极限", sizeMB: 151.7 },
+      { id: "1.9.1", chapter: 1, title: "函数的左右极限及需要求左右极限的情形", sizeMB: 329.5 },
+      { id: "1.10.1", chapter: 1, title: "极限的拆分", sizeMB: 74.9 },
+      { id: "1.11.1", chapter: 1, title: "无穷小的比较", sizeMB: 194.8 },
+      { id: "1.12.1", chapter: 1, title: "无穷小与函数极限之间的关系", sizeMB: 70.4 },
+      { id: "1.13.1", chapter: 1, title: "利用极限的保号性判定极值点", sizeMB: 206.4 },
+      { id: "1.14.1", chapter: 1, title: "求函数图像的渐近线", sizeMB: 138.6 },
+      { id: "1.15.1", chapter: 1, title: "利用夹逼定理求数列极限", sizeMB: 273.5 },
+      { id: "1.16.1", chapter: 1, title: "证明单调有界数列的极限存在（上）", sizeMB: 215.3 },
+      { id: "1.17.1", chapter: 1, title: "证明单调有界数列的极限存在（中）", sizeMB: 244.5 },
+      { id: "1.18.1", chapter: 1, title: "证明单调有界数列的极限存在（下）", sizeMB: 214.7 },
+      { id: "1.19.1", chapter: 1, title: "证明连续、已知连续求未知参数", sizeMB: 52.9 },
+      { id: "1.20.1", chapter: 1, title: "零点定理", sizeMB: 434.6 },
+      { id: "1.21.1", chapter: 1, title: "介值定理推论", sizeMB: 59.9 },
+      { id: "1.22.1", chapter: 1, title: "间断点", sizeMB: 441.5 },
+      // 第二章：一元函数微分学 (26)
+      { id: "2.1.1", chapter: 2, title: "判断函数在某点的可导性", sizeMB: 392.4 },
+      { id: "2.2.1", chapter: 2, title: "一般函数求导", sizeMB: 465.2 },
+      { id: "2.3.1", chapter: 2, title: "隐函数求导", sizeMB: 294.9 },
+      { id: "2.4.1", chapter: 2, title: "求高阶导数", sizeMB: 651.5 },
+      { id: "2.5.1", chapter: 2, title: "利用导数定义求极限", sizeMB: 315.7 },
+      { id: "2.6.1", chapter: 2, title: "参数方程求导（数三不用看）", sizeMB: 75.8 },
+      { id: "2.7.1", chapter: 2, title: "反函数求导", sizeMB: 97.7 },
+      { id: "2.8.1", chapter: 2, title: "求函数的极值", sizeMB: 353.7 },
+      { id: "2.9.1", chapter: 2, title: "求函数的最值", sizeMB: 66.7 },
+      { id: "2.10.1", chapter: 2, title: "求函数图像的凹凸区间、拐点", sizeMB: 267.6 },
+      { id: "2.11.1", chapter: 2, title: "求函数图像在某点处的切线方程、法线方程", sizeMB: 167.2 },
+      { id: "2.12.1", chapter: 2, title: "单调区间、极值点、凹凸区间、拐点、切线斜率在函数图像上的反映", sizeMB: 77.9 },
+      { id: "2.13.1", chapter: 2, title: "根据已知的变化率求变化率", sizeMB: 174.9 },
+      { id: "2.14.1", chapter: 2, title: "利用单调性比较大小", sizeMB: 193.8 },
+      { id: "2.15.1", chapter: 2, title: "证明不等式", sizeMB: 313.9 },
+      { id: "2.16.1", chapter: 2, title: "利用拉格朗日中值定理证明函数不等式", sizeMB: 199.3 },
+      { id: "2.17.1", chapter: 2, title: "利用函数图像的凹凸性证明函数不等式", sizeMB: 138.6 },
+      { id: "2.18.1", chapter: 2, title: "弹性函数与弹性分析（数一、数二不用看）", sizeMB: 210.3, nonMath1: true },
+      { id: "2.19.1", chapter: 2, title: "边际函数与边际分析（数一、数二不用看）", sizeMB: 153.0, nonMath1: true },
+      { id: "2.20.1", chapter: 2, title: "利用单调性求根的个数", sizeMB: 514.6 },
+      { id: "2.21.1", chapter: 2, title: "利用罗尔定理推论求根的个数", sizeMB: 171.3 },
+      { id: "2.22.1", chapter: 2, title: "微分中值定理（上）", sizeMB: 429.4 },
+      { id: "2.23.1", chapter: 2, title: "微分中值定理（中）", sizeMB: 332.9 },
+      { id: "2.24.1", chapter: 2, title: "微分中值定理（下）", sizeMB: 204.3 },
+      { id: "2.25.1", chapter: 2, title: "泰勒公式", sizeMB: 162.4 },
+      { id: "2.26.1", chapter: 2, title: "利用泰勒公式证明不等式", sizeMB: 273.2 },
+      // 第三章：一元函数积分学 (16)
+      { id: "3.1.1", chapter: 3, title: "求简单的不定积分", sizeMB: 348.4 },
+      { id: "3.2.1", chapter: 3, title: "用第一类换元法计算不定积分", sizeMB: 263.3 },
+      { id: "3.3.1", chapter: 3, title: "用第二类换元法计算不定积分", sizeMB: 86.9 },
+      { id: "3.4.1", chapter: 3, title: "用分部积分法计算不定积分", sizeMB: 87.2 },
+      { id: "3.5.1", chapter: 3, title: "计算定积分、广义积分（广义积分也叫反常积分）", sizeMB: 373.2 },
+      { id: "3.6.1", chapter: 3, title: "判断广义积分的敛散性（广义积分也叫反常积分）", sizeMB: 223.9 },
+      { id: "3.7.1", chapter: 3, title: "积分中值定理", sizeMB: 143.7 },
+      { id: "3.8.1", chapter: 3, title: "利用拉格朗日中值定理证明积分不等式", sizeMB: 80.5 },
+      { id: "3.9.1", chapter: 3, title: "利用柯西积分不等式证明积分不等式", sizeMB: 74.7 },
+      { id: "3.10.1", chapter: 3, title: "变限积分函数的性质", sizeMB: 153.3 },
+      { id: "3.11.1", chapter: 3, title: "变限积分函数求导", sizeMB: 200.6 },
+      { id: "3.12.1", chapter: 3, title: "利用变上限积分函数证明积分不等式", sizeMB: 134.2 },
+      { id: "3.13.1", chapter: 3, title: "利用定积分求数列极限", sizeMB: 137.1 },
+      { id: "3.14.1", chapter: 3, title: "利用定积分求平面面积", sizeMB: 146.7 },
+      { id: "3.15.1", chapter: 3, title: "利用定积分求旋转体侧面积（数三不用看）", sizeMB: 40.6 },
+      { id: "3.16.1", chapter: 3, title: "利用定积分求旋转体体积", sizeMB: 36.3 },
+      // 第四章：常微分方程 (9)
+      { id: "4.1.1", chapter: 4, title: "第一课一阶微分方程（上）", sizeMB: 78.3 },
+      { id: "4.2.1", chapter: 4, title: "第二课一阶微分方程（中）", sizeMB: 126.1 },
+      { id: "4.3.1", chapter: 4, title: "第三课一阶微分方程（下）（数二、数三不用看）", sizeMB: 304.2 },
+      { id: "4.4.1", chapter: 4, title: "第四课常系数齐次线性微分方程", sizeMB: 165.7 },
+      { id: "4.5.1", chapter: 4, title: "第五课常系数非齐次线性微分方程", sizeMB: 237.7 },
+      { id: "4.6.1", chapter: 4, title: "第六课线性微分方程的解的结构", sizeMB: 116.2 },
+      { id: "4.7.1", chapter: 4, title: "第七课可降阶的高阶微分方程（数三不用看）", sizeMB: 86.6 },
+      { id: "4.8.1", chapter: 4, title: "第八课差分方程（数一、数二不用看）", sizeMB: 119.0, nonMath1: true },
+      { id: "4.9.1", chapter: 4, title: "第九课欧拉方程（数二、数三不用看）", sizeMB: 68.5 }
+    ];
+
+    // =========================================================================
+    // 2. QUESTION BANK (60 VERIFIED CALCULUS I QUESTIONS)
+    //    24 Choice + 18 Fill-in-the-blank + 18 True/False
+    // =========================================================================
+    const QUESTION_BANK = [
+      // ---------- 第一章：函数、极限与连续 (15) ----------
+      {
+        id: "Q101", chapter: 1, type: "choice", topic: "等价无穷小与重要极限", videoId: "1.5.1",
+        stem: "求极限 lim<sub>x→0</sub> (sin 3x) / x 的值为：",
+        options: ["1", "3", "1/3", "0"],
+        answer: "B",
+        explanation: "当 x→0 时，sin 3x ~ 3x，故原式 = lim<sub>x→0</sub> (3x)/x = 3。"
+      },
+      {
+        id: "Q102", chapter: 1, type: "choice", topic: "幂指函数极限", videoId: "1.8.1",
+        stem: "求极限 lim<sub>x→∞</sub> (1 + 2/x)<sup>x</sup> 的值为：",
+        options: ["e", "e²", "e<sup>1/2</sup>", "1"],
+        answer: "B",
+        explanation: "利用第二重要极限 lim<sub>u→∞</sub> (1 + 1/u)<sup>u</sup> = e，原式 = lim [(1 + 2/x)<sup>x/2</sup>]<sup>2</sup> = e²。"
+      },
+      {
+        id: "Q103", chapter: 1, type: "choice", topic: "等价无穷小代换", videoId: "1.5.1",
+        stem: "当 x→0 时，若 1 - cos x 与 ax² 是等价无穷小，则常数 a 等于：",
+        options: ["1", "1/2", "-1/2", "2"],
+        answer: "B",
+        explanation: "由常用等价无穷小公式：x→0 时 1 - cos x ~ (1/2)x²，因此 a = 1/2。"
+      },
+      {
+        id: "Q104", chapter: 1, type: "choice", topic: "间断点分类", videoId: "1.22.1",
+        stem: "点 x = 0 是函数 f(x) = (sin x) / x 的：",
+        options: ["可去间断点", "跳跃间断点", "无穷间断点", "振荡间断点"],
+        answer: "A",
+        explanation: "函数在 x = 0 处无定义，但 lim<sub>x→0</sub> (sin x)/x = 1 存在，故 x = 0 为可去间断点。"
+      },
+      {
+        id: "Q105", chapter: 1, type: "choice", topic: "洛必达法则", videoId: "1.6.1",
+        stem: "求极限 lim<sub>x→0</sub> (e<sup>x</sup> - 1 - x) / x² 的值为：",
+        options: ["0", "1", "1/2", "2"],
+        answer: "C",
+        explanation: "属于 0/0 型，连续使用两次洛必达法则：lim (e<sup>x</sup> - 1)/(2x) = lim e<sup>x</sup>/2 = 1/2。"
+      },
+      {
+        id: "Q106", chapter: 1, type: "choice", topic: "函数连续性求参数", videoId: "1.19.1",
+        stem: "设 f(x) = (x² - 1)/(x - 1)（x ≠ 1），f(1) = a。若 f(x) 在 x = 1 处连续，则 a =：",
+        options: ["0", "1", "2", "-2"],
+        answer: "C",
+        explanation: "连续要求 f(1) = lim<sub>x→1</sub> (x² - 1)/(x - 1) = lim<sub>x→1</sub> (x + 1) = 2，故 a = 2。"
+      },
+      {
+        id: "Q107", chapter: 1, type: "fill", topic: "∞/∞型极限", videoId: "1.4.1",
+        stem: "极限 lim<sub>x→∞</sub> (3x² + 2x - 1) / (x² - 5) = ______ 。",
+        answer: "3",
+        accept: ["3"],
+        explanation: "分子分母同除以最高次幂 x²，抓大头得系数比 3/1 = 3。"
+      },
+      {
+        id: "Q108", chapter: 1, type: "fill", topic: "等价无穷小代换", videoId: "1.5.1",
+        stem: "极限 lim<sub>x→0</sub> ln(1 + 2x) / x = ______ 。",
+        answer: "2",
+        accept: ["2"],
+        explanation: "当 x→0 时 ln(1 + 2x) ~ 2x，故原式 = lim (2x)/x = 2。"
+      },
+      {
+        id: "Q109", chapter: 1, type: "fill", topic: "0·∞型极限", videoId: "1.7.1",
+        stem: "极限 lim<sub>x→0⁺</sub> (x · ln x) = ______ 。",
+        answer: "0",
+        accept: ["0"],
+        explanation: "化为 ∞/∞ 型：lim (ln x) / (1/x)，用洛必达法则得 lim (1/x) / (-1/x²) = lim (-x) = 0。"
+      },
+      {
+        id: "Q110", chapter: 1, type: "fill", topic: "函数图像渐近线", videoId: "1.14.1",
+        stem: "曲线 y = (2x + 1) / (x - 3) 的水平渐近线方程为 y = ______ 。",
+        answer: "2",
+        accept: ["2", "y=2"],
+        explanation: "lim<sub>x→∞</sub> (2x + 1)/(x - 3) = 2，故水平渐近线为 y = 2。"
+      },
+      {
+        id: "Q111", chapter: 1, type: "fill", topic: "夹逼定理求数列极限", videoId: "1.15.1",
+        stem: "数列极限 lim<sub>n→∞</sub> n · [1/(n²+1) + 1/(n²+2) + … + 1/(n²+n)] = ______ 。",
+        answer: "1",
+        accept: ["1"],
+        explanation: "由放缩 n²/(n²+n) ≤ 原式 ≤ n²/(n²+1)，两端极限均为 1，由夹逼定理得极限为 1。"
+      },
+      {
+        id: "Q112", chapter: 1, type: "judge", topic: "连续与极限的关系", videoId: "1.19.1",
+        stem: "若函数 f(x) 在点 x₀ 处连续，则 f(x) 在点 x₀ 处的极限一定存在。",
+        answer: "true",
+        explanation: "正确。连续的定义即 lim<sub>x→x₀</sub> f(x) = f(x₀)，前提就是该点极限存在。"
+      },
+      {
+        id: "Q113", chapter: 1, type: "judge", topic: "无穷小与无穷大的性质", videoId: "1.11.1",
+        stem: "有限个无穷小之和仍是无穷小，但两个无穷大之和不一定是无穷大。",
+        answer: "true",
+        explanation: "正确。例如 x→+∞ 时，x 与 -x 均为无穷大，但两者之和恒为 0。"
+      },
+      {
+        id: "Q114", chapter: 1, type: "judge", topic: "极限存在与函数定义", videoId: "1.9.1",
+        stem: "若 lim<sub>x→x₀</sub> f(x) 存在，则函数 f(x) 在点 x₀ 处一定有定义。",
+        answer: "false",
+        explanation: "错误。极限只考察 x₀ 去心邻域内的变化趋势，与函数在 x₀ 本身是否有定义无关。"
+      },
+      {
+        id: "Q115", chapter: 1, type: "judge", topic: "零点定理", videoId: "1.20.1",
+        stem: "闭区间 [a, b] 上的连续函数若满足 f(a)·f(b) < 0，则方程 f(x) = 0 在 (a, b) 内至少有一个实根。",
+        answer: "true",
+        explanation: "正确。这就是闭区间上连续函数的零点存在定理。"
+      },
+
+      // ---------- 第二章：一元函数微分学 (15) ----------
+      {
+        id: "Q201", chapter: 2, type: "choice", topic: "复合函数求导", videoId: "2.2.1",
+        stem: "设 f(x) = ln(cos x)，则 f'(x) 等于：",
+        options: ["tan x", "-tan x", "cot x", "-cot x"],
+        answer: "B",
+        explanation: "由链式法则：f'(x) = (1 / cos x) · (-sin x) = -tan x。"
+      },
+      {
+        id: "Q202", chapter: 2, type: "choice", topic: "导数定义求极限", videoId: "2.5.1",
+        stem: "已知 f'(x₀) = 2，则 lim<sub>h→0</sub> [f(x₀ + 3h) - f(x₀)] / h 的值为：",
+        options: ["2", "3", "6", "2/3"],
+        answer: "C",
+        explanation: "原式 = 3 · lim<sub>h→0</sub> [f(x₀ + 3h) - f(x₀)] / (3h) = 3 f'(x₀) = 3 × 2 = 6。"
+      },
+      {
+        id: "Q203", chapter: 2, type: "choice", topic: "函数的极值", videoId: "2.8.1",
+        stem: "函数 y = x³ - 3x 的极大值点为：",
+        options: ["x = -1", "x = 1", "x = 0", "x = 3"],
+        answer: "A",
+        explanation: "y' = 3x² - 3 = 0 得驻点 x = ±1；y'' = 6x，在 x = -1 处 y''(-1) = -6 < 0，故 x = -1 为极大值点。"
+      },
+      {
+        id: "Q204", chapter: 2, type: "choice", topic: "凹凸区间与拐点", videoId: "2.10.1",
+        stem: "曲线 y = x³ - 3x² + 1 的拐点横坐标为：",
+        options: ["x = 0", "x = 1", "x = 2", "x = -1"],
+        answer: "B",
+        explanation: "y' = 3x² - 6x，y'' = 6x - 6。令 y'' = 0 得 x = 1，且在 x = 1 两侧 y'' 变号，故拐点横坐标为 x = 1。"
+      },
+      {
+        id: "Q205", chapter: 2, type: "choice", topic: "高阶导数", videoId: "2.4.1",
+        stem: "设 y = e<sup>2x</sup>，则其 n 阶导数 y<sup>(n)</sup> 等于：",
+        options: ["e<sup>2x</sup>", "2e<sup>2x</sup>", "2<sup>n</sup>e<sup>2x</sup>", "n! e<sup>2x</sup>"],
+        answer: "C",
+        explanation: "每次求导均乘出系数 2，归纳可得 y<sup>(n)</sup> = 2<sup>n</sup>e<sup>2x</sup>。"
+      },
+      {
+        id: "Q206", chapter: 2, type: "choice", topic: "参数方程求导", videoId: "2.6.1",
+        stem: "设参数方程 x = t² + 1，y = t³，则 dy/dx 在 t = 1 处的值为：",
+        options: ["1", "3/2", "2/3", "3"],
+        answer: "B",
+        explanation: "dy/dx = (dy/dt) / (dx/dt) = (3t²) / (2t) = 3t/2，代入 t = 1 得 3/2。"
+      },
+      {
+        id: "Q207", chapter: 2, type: "fill", topic: "切线方程", videoId: "2.11.1",
+        stem: "曲线 y = e<sup>x</sup> 在点 (0, 1) 处的切线斜率为 ______ 。",
+        answer: "1",
+        accept: ["1"],
+        explanation: "y' = e<sup>x</sup>，在 x = 0 处切线斜率 k = e<sup>0</sup> = 1。"
+      },
+      {
+        id: "Q208", chapter: 2, type: "fill", topic: "二阶导数计算", videoId: "2.4.1",
+        stem: "设 y = x·e<sup>x</sup>，则 y''(0) = ______ 。",
+        answer: "2",
+        accept: ["2"],
+        explanation: "y' = (x + 1)e<sup>x</sup>，y'' = (x + 2)e<sup>x</sup>，故 y''(0) = 2·e<sup>0</sup> = 2。"
+      },
+      {
+        id: "Q209", chapter: 2, type: "fill", topic: "隐函数求导", videoId: "2.3.1",
+        stem: "由方程 x² + y² = 5 确定的隐函数在点 (1, 2) 处的导数 dy/dx = ______ 。",
+        answer: "-1/2",
+        accept: ["-1/2", "-0.5"],
+        explanation: "两边对 x 求导：2x + 2y·y' = 0，得 y' = -x/y，代入 (1, 2) 得 -1/2。"
+      },
+      {
+        id: "Q210", chapter: 2, type: "fill", topic: "闭区间最值", videoId: "2.9.1",
+        stem: "函数 f(x) = x² - 4x + 5 在闭区间 [0, 3] 上的最小值为 ______ 。",
+        answer: "1",
+        accept: ["1"],
+        explanation: "f'(x) = 2x - 4 = 0 得驻点 x = 2 ∈ [0, 3]，比较 f(0)=5, f(2)=1, f(3)=2，最小值为 1。"
+      },
+      {
+        id: "Q211", chapter: 2, type: "fill", topic: "泰勒公式", videoId: "2.25.1",
+        stem: "e<sup>x</sup> 在 x = 0 处的二阶麦克劳林多项式为 1 + x + ______ 。（用 x^2 表示 x 平方）",
+        answer: "x^2/2",
+        accept: ["x^2/2", "1/2x^2", "0.5x^2", "(1/2)x^2", "x²/2"],
+        explanation: "e<sup>x</sup> = 1 + x + x²/2! + o(x²)，二次项为 x²/2。"
+      },
+      {
+        id: "Q212", chapter: 2, type: "judge", topic: "可导与连续的关系", videoId: "2.1.1",
+        stem: "函数在某点可导，则在该点一定连续；反之，连续不一定可导。",
+        answer: "true",
+        explanation: "正确。可导必连续，连续不一定可导（如 y = |x| 在 x = 0 处）。"
+      },
+      {
+        id: "Q213", chapter: 2, type: "judge", topic: "驻点与极值点", videoId: "2.8.1",
+        stem: "若 f'(x₀) = 0，则 x₀ 一定是函数 f(x) 的极值点。",
+        answer: "false",
+        explanation: "错误。反例：f(x) = x³ 在 x = 0 处满足 f'(0) = 0，但 x = 0 不是极值点（而是拐点）。"
+      },
+      {
+        id: "Q214", chapter: 2, type: "judge", topic: "某点可导性判断", videoId: "2.1.1",
+        stem: "函数 f(x) = |x| 在 x = 0 处连续且可导。",
+        answer: "false",
+        explanation: "错误。f(x) = |x| 在 x = 0 处左导数为 -1、右导数为 1，左右导数不相等，故不可导。"
+      },
+      {
+        id: "Q215", chapter: 2, type: "judge", topic: "罗尔中值定理", videoId: "2.22.1",
+        stem: "若 f(x) 在 [a, b] 上连续、在 (a, b) 内可导且 f(a) = f(b)，则至少存在一点 ξ ∈ (a, b) 使得 f'(ξ) = 0。",
+        answer: "true",
+        explanation: "正确。这是罗尔（Rolle）中值定理的完整表述。"
+      },
+
+      // ---------- 第三章：一元函数积分学 (15) ----------
+      {
+        id: "Q301", chapter: 3, type: "choice", topic: "基本不定积分公式", videoId: "3.1.1",
+        stem: "不定积分 ∫ [1 / (1 + x²)] dx 等于：",
+        options: ["arcsin x + C", "arctan x + C", "ln(1 + x²) + C", "sec²x + C"],
+        answer: "B",
+        explanation: "因为 (arctan x)' = 1 / (1 + x²)，所以 ∫ [1/(1+x²)] dx = arctan x + C。"
+      },
+      {
+        id: "Q302", chapter: 3, type: "choice", topic: "对称区间定积分", videoId: "3.5.1",
+        stem: "定积分 ∫<sub>-1</sub><sup>1</sup> (x³ + cos x) dx 的值为：",
+        options: ["0", "sin 1", "2sin 1", "2cos 1"],
+        answer: "C",
+        explanation: "x³ 为奇函数在 [-1, 1] 上积分为 0；cos x 为偶函数，原式 = 2 ∫<sub>0</sub><sup>1</sup> cos x dx = 2sin 1。"
+      },
+      {
+        id: "Q303", chapter: 3, type: "choice", topic: "变限积分求导", videoId: "3.11.1",
+        stem: "设 F(x) = ∫<sub>0</sub><sup>x²</sup> sin t dt，则 F'(x) 等于：",
+        options: ["sin(x²)", "2x·sin(x²)", "cos(x²)", "-2x·cos(x²)"],
+        answer: "B",
+        explanation: "由变上限积分求导与复合函数求导法则：F'(x) = sin(x²) · (x²)' = 2x·sin(x²)。"
+      },
+      {
+        id: "Q304", chapter: 3, type: "choice", topic: "广义积分敛散性", videoId: "3.6.1",
+        stem: "反常积分 ∫<sub>1</sub><sup>+∞</sup> (1 / x<sup>p</sup>) dx 收敛的充分必要条件是：",
+        options: ["p > 0", "p ≥ 1", "p > 1", "p < 1"],
+        answer: "C",
+        explanation: "无穷限 p-积分 ∫<sub>1</sub><sup>+∞</sup> (1/x<sup>p</sup>) dx 当且仅当 p > 1 时收敛，p ≤ 1 时发散。"
+      },
+      {
+        id: "Q305", chapter: 3, type: "choice", topic: "分部积分法", videoId: "3.4.1",
+        stem: "不定积分 ∫ x·e<sup>x</sup> dx 等于：",
+        options: ["(x + 1)e<sup>x</sup> + C", "(x - 1)e<sup>x</sup> + C", "x·e<sup>x</sup> + C", "e<sup>x</sup> + C"],
+        answer: "B",
+        explanation: "分部积分：∫ x d(e<sup>x</sup>) = x·e<sup>x</sup> - ∫ e<sup>x</sup> dx = (x - 1)e<sup>x</sup> + C。"
+      },
+      {
+        id: "Q306", chapter: 3, type: "choice", topic: "定积分求平面面积", videoId: "3.14.1",
+        stem: "由曲线 y = x² 与直线 y = x 所围成的平面图形面积为：",
+        options: ["1/2", "1/3", "1/6", "1/4"],
+        answer: "C",
+        explanation: "交点为 (0,0) 与 (1,1)，面积 S = ∫<sub>0</sub><sup>1</sup> (x - x²) dx = [x²/2 - x³/3]<sub>0</sub><sup>1</sup> = 1/2 - 1/3 = 1/6。"
+      },
+      {
+        id: "Q307", chapter: 3, type: "fill", topic: "牛顿-莱布尼茨公式", videoId: "3.5.1",
+        stem: "定积分 ∫<sub>0</sub><sup>1</sup> e<sup>x</sup> dx = ______ 。",
+        answer: "e-1",
+        accept: ["e-1", "e - 1"],
+        explanation: "原式 = e<sup>x</sup>|<sub>0</sub><sup>1</sup> = e¹ - e⁰ = e - 1。"
+      },
+      {
+        id: "Q308", chapter: 3, type: "fill", topic: "广义积分计算", videoId: "3.5.1",
+        stem: "广义积分 ∫<sub>0</sub><sup>+∞</sup> e<sup>-x</sup> dx = ______ 。",
+        answer: "1",
+        accept: ["1"],
+        explanation: "原式 = [-e<sup>-x</sup>]<sub>0</sub><sup>+∞</sup> = 0 - (-1) = 1。"
+      },
+      {
+        id: "Q309", chapter: 3, type: "fill", topic: "三角函数定积分", videoId: "3.5.1",
+        stem: "定积分 ∫<sub>0</sub><sup>π</sup> sin x dx = ______ 。",
+        answer: "2",
+        accept: ["2"],
+        explanation: "原式 = [-cos x]<sub>0</sub><sup>π</sup> = -(-1) - (-1) = 2。"
+      },
+      {
+        id: "Q310", chapter: 3, type: "fill", topic: "旋转体体积", videoId: "3.16.1",
+        stem: "曲线 y = √x（0 ≤ x ≤ 1）绕 x 轴旋转一周所得旋转体的体积为 ______ 。",
+        answer: "π/2",
+        accept: ["π/2", "pi/2", "0.5π", "0.5pi", "1/2π"],
+        explanation: "体积 V = π ∫<sub>0</sub><sup>1</sup> (√x)² dx = π ∫<sub>0</sub><sup>1</sup> x dx = π/2。"
+      },
+      {
+        id: "Q311", chapter: 3, type: "judge", topic: "奇偶性简化积分", videoId: "3.5.1",
+        stem: "若 f(x) 是奇函数且在 [-a, a] 上连续，则 ∫<sub>-a</sub><sup>a</sup> f(x) dx = 0。",
+        answer: "true",
+        explanation: "正确。奇函数在关于原点对称区间上的定积分为 0。"
+      },
+      {
+        id: "Q312", chapter: 3, type: "judge", topic: "定积分基本概念", videoId: "3.5.1",
+        stem: "定积分 ∫<sub>a</sub><sup>b</sup> f(x) dx 的值与积分变量的记号无关，只与被积函数及积分上下限有关。",
+        answer: "true",
+        explanation: "正确。定积分是一个确定的常数，∫<sub>a</sub><sup>b</sup> f(x) dx = ∫<sub>a</sub><sup>b</sup> f(t) dt。"
+      },
+      {
+        id: "Q313", chapter: 3, type: "judge", topic: "不定积分概念", videoId: "3.1.1",
+        stem: "若 F(x) 是 f(x) 的一个原函数，则不定积分 ∫ f(x) dx = F(x)，不需要加任意常数 C。",
+        answer: "false",
+        explanation: "错误。不定积分表示 f(x) 的全体原函数，必须写作 F(x) + C。"
+      },
+      {
+        id: "Q314", chapter: 3, type: "judge", topic: "广义积分敛散性", videoId: "3.6.1",
+        stem: "反常积分 ∫<sub>1</sub><sup>+∞</sup> (1/x) dx 是收敛的。",
+        answer: "false",
+        explanation: "错误。p = 1 时，ln x|<sub>1</sub><sup>+∞</sup> = +∞，该广义积分发散。"
+      },
+      {
+        id: "Q315", chapter: 3, type: "judge", topic: "变限积分函数性质", videoId: "3.10.1",
+        stem: "连续函数 f(x) 的变上限积分函数 Φ(x) = ∫<sub>a</sub><sup>x</sup> f(t) dt 一定可导，且 Φ'(x) = f(x)。",
+        answer: "true",
+        explanation: "正确。这是微积分基本定理（原函数存在定理）的核心结论。"
+      },
+
+      // ---------- 第四章：常微分方程 (15) ----------
+      {
+        id: "Q401", chapter: 4, type: "choice", topic: "常系数齐次线性微分方程", videoId: "4.4.1",
+        stem: "微分方程 y'' - 3y' + 2y = 0 的通解为：",
+        options: ["y = C₁e<sup>x</sup> + C₂e<sup>2x</sup>", "y = C₁e<sup>-x</sup> + C₂e<sup>-2x</sup>", "y = (C₁ + C₂x)e<sup>x</sup>", "y = C₁cos x + C₂sin x"],
+        answer: "A",
+        explanation: "特征方程 r² - 3r + 2 = 0，解得两不等实根 r₁ = 1, r₂ = 2，故通解为 C₁e<sup>x</sup> + C₂e<sup>2x</sup>。"
+      },
+      {
+        id: "Q402", chapter: 4, type: "choice", topic: "可分离变量微分方程", videoId: "4.1.1",
+        stem: "微分方程 y' = 2xy 的通解为：",
+        options: ["y = Ce<sup>x</sup>", "y = Ce<sup>x²</sup>", "y = x² + C", "y = Ce<sup>2x</sup>"],
+        answer: "B",
+        explanation: "分离变量：dy/y = 2x dx，两边积分得 ln|y| = x² + C₁，故 y = Ce<sup>x²</sup>。"
+      },
+      {
+        id: "Q403", chapter: 4, type: "choice", topic: "复根型齐次微分方程", videoId: "4.4.1",
+        stem: "微分方程 y'' + 4y = 0 的通解为：",
+        options: ["C₁e<sup>2x</sup> + C₂e<sup>-2x</sup>", "C₁cos 2x + C₂sin 2x", "(C₁ + C₂x)e<sup>2x</sup>", "C₁cos 4x + C₂sin 4x"],
+        answer: "B",
+        explanation: "特征方程 r² + 4 = 0，特征根 r = ±2i（α=0, β=2），通解为 C₁cos 2x + C₂sin 2x。"
+      },
+      {
+        id: "Q404", chapter: 4, type: "choice", topic: "重根型齐次微分方程", videoId: "4.4.1",
+        stem: "微分方程 y'' - 2y' + y = 0 的通解为：",
+        options: ["C₁e<sup>x</sup> + C₂e<sup>-x</sup>", "(C₁ + C₂x)e<sup>x</sup>", "C₁e<sup>x</sup>", "(C₁ + C₂x)e<sup>-x</sup>"],
+        answer: "B",
+        explanation: "特征方程 (r - 1)² = 0 有二重实根 r₁ = r₂ = 1，故通解为 (C₁ + C₂x)e<sup>x</sup>。"
+      },
+      {
+        id: "Q405", chapter: 4, type: "choice", topic: "常系数非齐次特解形式", videoId: "4.5.1",
+        stem: "求微分方程 y'' - y = e<sup>x</sup> 的特解 y* 时，应设特解形式为：",
+        options: ["Ae<sup>x</sup>", "Ax·e<sup>x</sup>", "Ax²·e<sup>x</sup>", "(Ax + B)e<sup>x</sup>"],
+        answer: "B",
+        explanation: "特征方程 r² - 1 = 0 的根为 ±1，λ = 1 是单特征根（k = 1），故设 y* = Ax·e<sup>x</sup>。"
+      },
+      {
+        id: "Q406", chapter: 4, type: "choice", topic: "微分方程的阶数", videoId: "4.1.1",
+        stem: "微分方程 (y'')³ + x(y')⁴ - y = 0 的阶数是：",
+        options: ["1 阶", "2 阶", "3 阶", "4 阶"],
+        answer: "B",
+        explanation: "微分方程的阶数是指方程中出现的未知函数导数的最高阶数（不是幂次），这里最高为二阶导数 y''，故为 2 阶。"
+      },
+      {
+        id: "Q407", chapter: 4, type: "fill", topic: "一阶微分方程特解", videoId: "4.1.1",
+        stem: "微分方程 y' = y 满足初始条件 y(0) = 3 的特解为 y = ______ 。",
+        answer: "3e^x",
+        accept: ["3e^x", "3*e^x"],
+        explanation: "通解为 y = Ce<sup>x</sup>，代入 y(0) = 3 得 C = 3，故特解为 y = 3e<sup>x</sup>。"
+      },
+      {
+        id: "Q408", chapter: 4, type: "fill", topic: "可降阶高阶微分方程", videoId: "4.7.1",
+        stem: "微分方程 y'' = 6x 满足 y(0) = 0, y'(0) = 1 的特解为 y = ______ 。",
+        answer: "x^3+x",
+        accept: ["x^3+x", "x³+x", "x+x^3"],
+        explanation: "积分一次得 y' = 3x² + C₁，由 y'(0)=1 得 C₁=1；再积分得 y = x³ + x + C₂，由 y(0)=0 得 C₂=0。"
+      },
+      {
+        id: "Q409", chapter: 4, type: "fill", topic: "特征方程与韦达定理", videoId: "4.4.1",
+        stem: "齐次线性微分方程 y'' - 5y' + 6y = 0 的两个特征根之和为 ______ 。",
+        answer: "5",
+        accept: ["5"],
+        explanation: "特征方程 r² - 5r + 6 = 0，特征根为 r₁ = 2, r₂ = 3，两根之和为 5。"
+      },
+      {
+        id: "Q410", chapter: 4, type: "fill", topic: "欧拉方程", videoId: "4.9.1",
+        stem: "欧拉方程 x²y'' + xy' - y = 0（x > 0）的特征根为 ±1，其通解为 y = C₁x + C₂·( ______ )。",
+        answer: "1/x",
+        accept: ["1/x", "x^-1", "x^(-1)"],
+        explanation: "令 x = e<sup>t</sup>，r = ±1 对应解 e<sup>t</sup> = x 与 e<sup>-t</sup> = 1/x。"
+      },
+      {
+        id: "Q411", chapter: 4, type: "judge", topic: "线性微分方程解的结构", videoId: "4.6.1",
+        stem: "若 y₁(x) 和 y₂(x) 是二阶齐次线性微分方程的两个线性无关特解，则 C₁y₁(x) + C₂y₂(x) 是该方程的通解。",
+        answer: "true",
+        explanation: "正确。二阶齐次线性微分方程的通解由两个线性无关特解的线性组合构成。"
+      },
+      {
+        id: "Q412", chapter: 4, type: "judge", topic: "非齐次解的结构", videoId: "4.6.1",
+        stem: "二阶非齐次线性微分方程的任意两个特解之差，是其对应齐次线性微分方程的解。",
+        answer: "true",
+        explanation: "正确。L(y₁ - y₂) = L(y₁) - L(y₂) = f(x) - f(x) = 0。"
+      },
+      {
+        id: "Q413", chapter: 4, type: "judge", topic: "通解与奇解", videoId: "4.1.1",
+        stem: "任何微分方程的通解都一定包含该方程的全部解。",
+        answer: "false",
+        explanation: "错误。某些非线性微分方程存在不能由通解中任意常数取特定值得到的“奇解”。"
+      },
+      {
+        id: "Q414", chapter: 4, type: "judge", topic: "一阶线性微分方程", videoId: "4.2.1",
+        stem: "一阶线性微分方程 y' + P(x)y = Q(x) 的通解中只含有一个独立的任意常数。",
+        answer: "true",
+        explanation: "正确。n 阶微分方程的通解中含有 n 个相互独立的任意常数，一阶即 1 个。"
+      },
+      {
+        id: "Q415", chapter: 4, type: "judge", topic: "非齐次解的叠加性", videoId: "4.6.1",
+        stem: "设 y₁ 和 y₂ 是二阶非齐次线性微分方程 L(y) = f(x)（f(x) ≢ 0）的两个特解，则 y₁ + y₂ 仍是该非齐次方程的解。",
+        answer: "false",
+        explanation: "错误。L(y₁ + y₂) = f(x) + f(x) = 2f(x) ≠ f(x)，非齐次方程不满足直接叠加。"
+      }
+    ];
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    const STORAGE_KEY = "gaoshu1_prep_state_v1";
+
+    function getTodayDateStr() {
+      // Anchor to user's actual local clock; if within prep window use it, else default cleanly
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, "0");
+      const d = String(now.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
+    function addDays(dateStr, offset) {
+      const [y, m, d] = dateStr.split("-").map(Number);
+      const dt = new Date(y, m - 1, d + offset);
+      const yy = dt.getFullYear();
+      const mm = String(dt.getMonth() + 1).padStart(2, "0");
+      const dd = String(dt.getDate()).padStart(2, "0");
+      return `${yy}-${mm}-${dd}`;
+    }
+
+    // Build 23 study days (2026-12-22 to 2027-01-13) + Day 24 Exam Day (2027-01-14)
+    const STUDY_DAYS = Array.from({ length: 23 }, (_, i) => ({
+      dayNum: i + 1,
+      date: addDays(START_DATE_STR, i),
+      isReviewDay: i >= 20
+    }));
+
+    function defaultState() {
+      return {
+        completedCourses: {},
+        courseDurations: {},
+        hideNonMath1: true,
+        checkIns: {},
+        dailyQuizzes: {},
+        mistakes: {}
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        const parsed = JSON.parse(raw);
+        return Object.assign(defaultState(), parsed);
+      } catch (e) {
+        return defaultState();
+      }
+    }
+
+    let state = loadState();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        // Ignore storage quota errors in restricted sandboxes
+      }
+    }
+
+    // UI transient state
+    let activeTab = "courses";
+    let courseViewMode = "schedule"; // 'schedule' | 'chapter'
+    let selectedDayNum = 1;
+    let selectedMood = "高效";
+    let currentQuizKey = "daily_" + getTodayDateStr();
+    let currentQuizMode = "daily"; // 'daily' | 'chapter_1..4' | 'mistakes'
+    let activeFillInputId = null;
+    let chapterChart = null;
+    let typeChart = null;
+
+    // Initialize selectedDayNum to match today if inside 2026-12-22..2027-01-13
+    (function initSelectedDay() {
+      const today = getTodayDateStr();
+      const idx = STUDY_DAYS.findIndex(d => d.date === today);
+      selectedDayNum = idx >= 0 ? idx + 1 : 1;
+    })();
+
+    // =========================================================================
+    // 4. UTILITIES (TOAST, SCHEDULE ALLOCATOR, ANSWER CHECKER)
+    // =========================================================================
+    function showToast(msg, type = "info") {
+      const container = document.getElementById("toast-container");
+      const el = document.createElement("div");
+      const colors = {
+        info: "bg-slate-900 text-white",
+        success: "bg-emerald-600 text-white",
+        warn: "bg-amber-600 text-white",
+        error: "bg-rose-600 text-white"
+      };
+      el.className = `pointer-events-auto px-4 py-2.5 rounded-xl shadow-lg text-sm font-medium fade-in ${colors[type] || colors.info}`;
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = "0";
+        el.style.transition = "opacity 0.25s";
+        setTimeout(() => el.remove(), 260);
+      }, 2400);
+    }
+
+    function getActiveCourses() {
+      return state.hideNonMath1 ? COURSES.filter(c => !c.nonMath1) : COURSES.slice();
+    }
+
+    // Distribute active courses evenly across Day 1 - Day 20 (order preserved)
+    function buildScheduleMap() {
+      const list = getActiveCourses();
+      const totalDays = 20;
+      const map = {};
+      for (let d = 1; d <= 23; d++) map[d] = [];
+      const basePerDay = Math.floor(list.length / totalDays);
+      const extra = list.length % totalDays;
+      let cursor = 0;
+      for (let d = 1; d <= totalDays; d++) {
+        const count = basePerDay + (d <= extra ? 1 : 0);
+        map[d] = list.slice(cursor, cursor + count);
+        cursor += count;
+      }
+      return map;
+    }
+
+    function normalizeMathAnswer(str) {
+      if (!str) return "";
+      return String(str)
+        .trim()
+        .toLowerCase()
+        .replace(/\s+/g, "")
+        .replace(/（/g, "(")
+        .replace(/）/g, ")")
+        .replace(/−/g, "-")
+        .replace(/²/g, "^2")
+        .replace(/³/g, "^3");
+    }
+
+    function isQuestionCorrect(q, userAns) {
+      if (userAns === undefined || userAns === null || String(userAns).trim() === "") return false;
+      if (q.type === "choice" || q.type === "judge") {
+        return String(userAns) === String(q.answer);
+      }
+      if (q.type === "fill") {
+        const normUser = normalizeMathAnswer(userAns);
+        const accepted = (q.accept || [q.answer]).map(normalizeMathAnswer);
+        return accepted.includes(normUser);
+      }
+      return false;
+    }
+
+    function getTypeLabel(type) {
+      return type === "choice" ? "选择题" : type === "fill" ? "填空题" : "判断题";
+    }
+
+    function formatDisplayAnswer(q, val) {
+      if (val === undefined || val === null || val === "") return "未作答";
+      if (q.type === "judge") return val === "true" ? "对 (√)" : "错 (×)";
+      return String(val);
+    }
+
+    // =========================================================================
+    // 5. COUNTDOWN & GLOBAL KPI HEADER
+    // =========================================================================
+    let countdownTimer = null;
+    function updateCountdown() {
+      const target = new Date(EXAM_DATE_ISO).getTime();
+      const now = Date.now();
+      const diff = Math.max(0, target - now);
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("cd-days").textContent = String(days);
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
+      document.getElementById("today-date-label").textContent = getTodayDateStr();
+    }
+
+    function updateHeaderKPIs() {
+      const active = getActiveCourses();
+      const doneCount = active.filter(c => state.completedCourses[c.id]).length;
+      document.getElementById("kpi-course-progress").textContent = `${doneCount} / ${active.length} 节`;
+
+      const checkinCount = Object.keys(state.checkIns).length;
+      document.getElementById("kpi-checkin-days").textContent = `${checkinCount} 天`;
+
+      const todayQuiz = state.dailyQuizzes["daily_" + getTodayDateStr()];
+      const answeredToday = todayQuiz ? Object.keys(todayQuiz.answers || {}).filter(k => String(todayQuiz.answers[k] || "").trim() !== "").length : 0;
+      const totalToday = todayQuiz ? todayQuiz.questionIds.length : 20;
+      document.getElementById("kpi-quiz-progress").textContent = `${answeredToday} / ${totalToday} 题`;
+
+      const pendingMistakes = Object.values(state.mistakes).filter(m => !m.mastered).length;
+      document.getElementById("kpi-mistake-count").textContent = `${pendingMistakes} 题`;
+
+      const badge = document.getElementById("nav-mistake-badge");
+      if (pendingMistakes > 0) {
+        badge.textContent = pendingMistakes;
+        badge.classList.remove("hidden");
+      } else {
+        badge.classList.add("hidden");
+      }
+    }
+
+    // =========================================================================
+    // 6. TAB 1: DAILY COURSE SCHEDULE & CATALOG
+    // =========================================================================
+    function renderChapterProgressCards() {
+      const container = document.getElementById("chapter-progress-cards");
+      const active = getActiveCourses();
+      container.innerHTML = [1, 2, 3, 4].map(chId => {
+        const chCourses = active.filter(c => c.chapter === chId);
+        const done = chCourses.filter(c => state.completedCourses[c.id]).length;
+        const total = chCourses.length;
+        const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+        const totalMB = chCourses.reduce((s, c) => s + c.sizeMB, 0);
+        const totalMin = chCourses.reduce((s, c) => s + (Number(state.courseDurations[c.id]) || 0), 0);
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm">
+            <div class="flex items-center justify-between text-xs font-bold text-slate-800">
+              <span>${CHAPTERS[chId].name}</span>
+              <span class="text-indigo-600 tabular-nums">${pct}%</span>
+            </div>
+            <div class="w-full h-2 bg-slate-100 rounded-full mt-2 overflow-hidden">
+              <div class="h-full bg-indigo-600 rounded-full transition-all" style="width:${pct}%"></div>
+            </div>
+            <div class="flex items-center justify-between text-[11px] text-slate-500 mt-2">
+              <span>${done}/${total} 节 · ${(totalMB / 1024).toFixed(2)} GB</span>
+              <span>${totalMin > 0 ? `已录 ${totalMin} 分钟` : "可录时长"}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderDayPills(scheduleMap) {
+      const container = document.getElementById("day-pills-container");
+      const today = getTodayDateStr();
+      container.innerHTML = STUDY_DAYS.map(d => {
+        const lessons = scheduleMap[d.dayNum] || [];
+        const allDone = lessons.length > 0 && lessons.every(c => state.completedCourses[c.id]);
+        const isToday = d.date === today;
+        const isActive = d.dayNum === selectedDayNum;
+        return `
+          <button data-day="${d.dayNum}" class="day-pill shrink-0 px-3 py-2 rounded-xl border text-left transition ${isActive ? "active" : "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100"}">
+            <div class="flex items-center justify-between gap-2 text-xs font-bold">
+              <span>Day ${d.dayNum}</span>
+              ${allDone ? '<span class="text-emerald-400">✓</span>' : isToday ? '<span class="text-[10px] px-1 rounded bg-amber-400 text-slate-900">今</span>' : ""}
+            </div>
+            <div class="text-[11px] opacity-80 mt-0.5">${d.date.slice(5)}</div>
+            <div class="text-[10px] opacity-75">${d.isReviewDay ? "冲刺复盘" : `${lessons.length} 节`}</div>
+          </button>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".day-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedDayNum = Number(btn.dataset.day);
+          renderCoursesTab();
+        });
+      });
+    }
+
+    function renderCourseItemCard(c) {
+      const done = !!state.completedCourses[c.id];
+      const dur = state.courseDurations[c.id] || "";
+      return `
+        <div class="bg-white rounded-2xl border ${done ? "border-emerald-200 bg-emerald-50/30" : "border-slate-200"} p-3.5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition">
+          <div class="flex items-start gap-3">
+            <input type="checkbox" data-course-check="${c.id}" ${done ? "checked" : ""} class="mt-1 w-4 h-4 rounded text-emerald-600 focus:ring-emerald-500 cursor-pointer shrink-0" />
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-bold">${c.id}</span>
+                <span class="text-sm font-semibold ${done ? "line-through text-slate-400" : "text-slate-900"}">${c.title}</span>
+                ${c.nonMath1 ? '<span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 text-[10px]">数一不用看</span>' : ""}
+              </div>
+              <div class="flex items-center gap-3 mt-1 text-xs text-slate-500">
+                <span>${CHAPTERS[c.chapter].short}</span>
+                <span>文件大小：${c.sizeMB}M</span>
+                ${dur ? `<span class="text-indigo-600 font-medium">已记时长：${dur} 分钟</span>` : ""}
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 pl-7 sm:pl-0 shrink-0">
+            <div class="flex items-center gap-1 bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-1.5">
+              <input type="number" min="1" max="300" data-course-dur="${c.id}" value="${dur}" placeholder="时长" class="w-12 bg-transparent text-xs text-slate-700 focus:outline-none text-right" />
+              <span class="text-[11px] text-slate-400">分</span>
+            </div>
+            <a href="${QUARK_URL}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-semibold transition flex items-center gap-1">
+              <i data-lucide="play" class="w-3.5 h-3.5"></i> 去夸克看
+            </a>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCoursesTab() {
+      document.getElementById("toggle-hide-non-math1").checked = state.hideNonMath1;
+      renderChapterProgressCards();
+
+      const scheduleMap = buildScheduleMap();
+      const scheduleBar = document.getElementById("schedule-day-bar");
+      const searchVal = (document.getElementById("course-search-input").value || "").trim().toLowerCase();
+      const statusFilter = document.getElementById("course-status-filter").value;
+      const container = document.getElementById("course-list-container");
+
+      if (courseViewMode === "schedule") {
+        scheduleBar.classList.remove("hidden");
+        renderDayPills(scheduleMap);
+        const dayObj = STUDY_DAYS[selectedDayNum - 1];
+        const rawLessons = scheduleMap[selectedDayNum] || [];
+        const daySizeMB = rawLessons.reduce((s, c) => s + c.sizeMB, 0);
+        document.getElementById("selected-day-summary").textContent = dayObj.isReviewDay
+          ? `Day ${dayObj.dayNum} · ${dayObj.date} · 考前综合冲刺与错题清零`
+          : `Day ${dayObj.dayNum} · ${dayObj.date} · 本日 ${rawLessons.length} 节（共 ${daySizeMB.toFixed(1)}M）`;
+
+        if (dayObj.isReviewDay) {
+          container.innerHTML = `
+            <div class="bg-indigo-50 border border-indigo-200 rounded-2xl p-6 text-center space-y-3">
+              <div class="w-12 h-12 rounded-2xl bg-indigo-600 text-white mx-auto flex items-center justify-center">
+                <i data-lucide="trophy" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-base font-bold text-indigo-950">Day ${dayObj.dayNum}（${dayObj.date}）· 考前总复习与错题清零</h3>
+              <p class="text-sm text-indigo-800 max-w-xl mx-auto">前 20 天已排完所有核心视频课程！这 3 天建议重点重做「错题集」中的待攻克题目，并对薄弱章节视频进行二倍速回看。</p>
+              <div class="flex justify-center gap-2 pt-1">
+                <button id="jump-to-mistakes-from-review" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold">前往错题集清零</button>
+                <button id="jump-to-quiz-from-review" class="px-4 py-2 rounded-xl bg-white hover:bg-indigo-100 text-indigo-700 border border-indigo-200 text-sm font-semibold">刷每日二十题</button>
+              </div>
+            </div>
+          `;
+          document.getElementById("jump-to-mistakes-from-review").addEventListener("click", () => switchTab("mistakes"));
+          document.getElementById("jump-to-quiz-from-review").addEventListener("click", () => switchTab("quiz"));
+        } else {
+          const filtered = rawLessons.filter(c => {
+            if (searchVal && !c.title.toLowerCase().includes(searchVal) && !c.id.includes(searchVal)) return false;
+            if (statusFilter === "done" && !state.completedCourses[c.id]) return false;
+            if (statusFilter === "todo" && state.completedCourses[c.id]) return false;
+            return true;
+          });
+          container.innerHTML = filtered.length
+            ? filtered.map(renderCourseItemCard).join("")
+            : `<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">当前筛选条件下本日无匹配课程。</div>`;
+        }
+      } else {
+        scheduleBar.classList.add("hidden");
+        const active = getActiveCourses().filter(c => {
+          if (searchVal && !c.title.toLowerCase().includes(searchVal) && !c.id.includes(searchVal)) return false;
+          if (statusFilter === "done" && !state.completedCourses[c.id]) return false;
+          if (statusFilter === "todo" && state.completedCourses[c.id]) return false;
+          return true;
+        });
+
+        let html = "";
+        [1, 2, 3, 4].forEach(chId => {
+          const items = active.filter(c => c.chapter === chId);
+          if (!items.length) return;
+          html += `
+            <div class="space-y-2.5">
+              <h3 class="text-sm font-bold text-slate-800 px-1 pt-2 flex items-center justify-between">
+                <span>${CHAPTERS[chId].name}</span>
+                <span class="text-xs font-normal text-slate-500">${items.length} 节</span>
+              </h3>
+              ${items.map(renderCourseItemCard).join("")}
+            </div>
+          `;
+        });
+        container.innerHTML = html || `<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">未找到匹配的课程视频。</div>`;
+      }
+
+      // Bind checkbox and duration listeners
+      container.querySelectorAll("[data-course-check]").forEach(cb => {
+        cb.addEventListener("change", () => {
+          const id = cb.dataset.courseCheck;
+          if (cb.checked) {
+            state.completedCourses[id] = true;
+            showToast(`已完成课程 ${id}`, "success");
+          } else {
+            delete state.completedCourses[id];
+          }
+          saveState();
+          updateHeaderKPIs();
+          renderCoursesTab();
+        });
+      });
+
+      container.querySelectorAll("[data-course-dur]").forEach(inp => {
+        inp.addEventListener("change", () => {
+          const id = inp.dataset.courseDur;
+          const val = Number(inp.value);
+          if (val > 0) {
+            state.courseDurations[id] = Math.round(val);
+            showToast(`已保存 ${id} 时长：${Math.round(val)} 分钟`, "info");
+          } else {
+            delete state.courseDurations[id];
+          }
+          saveState();
+          renderChapterProgressCards();
+        });
+      });
+
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 7. TAB 2: DAILY CHECK-IN
+    // =========================================================================
+    function calculateStreak() {
+      let streak = 0;
+      let cursor = getTodayDateStr();
+      if (!state.checkIns[cursor]) {
+        cursor = addDays(cursor, -1);
+      }
+      while (state.checkIns[cursor]) {
+        streak++;
+        cursor = addDays(cursor, -1);
+      }
+      return streak;
+    }
+
+    function renderCheckInTab() {
+      const today = getTodayDateStr();
+      const todayRec = state.checkIns[today];
+      const streak = calculateStreak();
+
+      document.getElementById("checkin-streak-badge").textContent = `连续 ${streak} 天`;
+      const activeDone = getActiveCourses().filter(c => state.completedCourses[c.id]).length;
+      document.getElementById("ci-course-stat").textContent = `累计 ${activeDone} 节`;
+
+      const todayQuiz = state.dailyQuizzes["daily_" + today];
+      const answeredToday = todayQuiz ? Object.keys(todayQuiz.answers || {}).filter(k => String(todayQuiz.answers[k] || "").trim() !== "").length : 0;
+      document.getElementById("ci-quiz-stat").textContent = `${answeredToday} / 20 题`;
+
+      if (todayRec) {
+        selectedMood = todayRec.mood || "高效";
+        document.getElementById("checkin-note-input").value = todayRec.note || "";
+        document.getElementById("btn-checkin-text").textContent = "更新今日打卡记录";
+      } else {
+        document.getElementById("btn-checkin-text").textContent = "完成今日打卡";
+      }
+
+      // Highlight mood buttons
+      document.querySelectorAll(".mood-btn").forEach(btn => {
+        const isSel = btn.dataset.mood === selectedMood;
+        btn.className = isSel
+          ? "mood-btn px-2 py-2 rounded-xl border border-indigo-600 bg-indigo-50 text-indigo-700 text-xs font-semibold transition"
+          : "mood-btn px-2 py-2 rounded-xl border border-slate-200 bg-white text-slate-600 text-xs font-semibold hover:bg-slate-50 transition";
+      });
+
+      // Render 24-day calendar (2026-12-22 to 2027-01-14)
+      const calGrid = document.getElementById("checkin-calendar-grid");
+      const allDates = [...STUDY_DAYS.map(d => d.date), "2027-01-14"];
+      calGrid.innerHTML = allDates.map((dt, idx) => {
+        const isExam = dt === "2027-01-14";
+        const isToday = dt === today;
+        const checked = !!state.checkIns[dt];
+        let cls = "bg-slate-50 border-slate-200 text-slate-700";
+        if (isExam) cls = "bg-rose-50 border-rose-300 text-rose-700";
+        else if (checked) cls = "bg-emerald-50 border-emerald-300 text-emerald-800";
+        else if (isToday) cls = "bg-indigo-50 border-indigo-400 text-indigo-800 ring-2 ring-indigo-200";
+
+        return `
+          <div class="rounded-xl border p-2.5 text-center ${cls}">
+            <div class="text-[10px] opacity-75">${isExam ? "考试日" : `Day ${idx + 1}`}</div>
+            <div class="text-xs font-bold mt-0.5">${dt.slice(5)}</div>
+            <div class="text-[11px] mt-1 font-semibold">
+              ${isExam ? "🎯 14:00" : checked ? "✓ 已打卡" : isToday ? "今日" : "待打卡"}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // Render history list
+      const historyEl = document.getElementById("checkin-history-list");
+      const entries = Object.entries(state.checkIns).sort((a, b) => b[0].localeCompare(a[0]));
+      if (!entries.length) {
+        historyEl.innerHTML = `<div class="text-xs text-slate-400 text-center py-6">还没有打卡记录，点击左侧“完成今日打卡”开启第 1 天！</div>`;
+      } else {
+        historyEl.innerHTML = entries.map(([dt, rec]) => `
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-start justify-between gap-3">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-bold text-slate-900">${dt}</span>
+                <span class="px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700 text-[10px] font-semibold">${rec.mood || "正常"}</span>
+                <span class="text-[11px] text-slate-500">看课 ${rec.coursesDoneCount || 0} 节 · 刷题 ${rec.quizDoneCount || 0}/20</span>
+              </div>
+              <p class="text-xs text-slate-600 mt-1">${rec.note ? rec.note : "（未填写复盘笔记）"}</p>
+            </div>
+            <span class="text-[10px] text-slate-400 shrink-0">${rec.time || ""}</span>
+          </div>
+        `).join("");
+      }
+
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 8. TAB 3: DAILY 20 QUESTIONS (CHOICE + FILL + JUDGE)
+    // =========================================================================
+    function seededShuffle(arr, seedStr) {
+      let seed = 0;
+      for (let i = 0; i < seedStr.length; i++) {
+        seed = ((seed << 5) - seed + seedStr.charCodeAt(i)) | 0;
+      }
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        seed = (seed * 1664525 + 1013904223) | 0;
+        const j = Math.abs(seed) % (i + 1);
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function generateDaily20Ids(seedStr) {
+      const choices = seededShuffle(QUESTION_BANK.filter(q => q.type === "choice"), seedStr + "_c").slice(0, 8);
+      const fills = seededShuffle(QUESTION_BANK.filter(q => q.type === "fill"), seedStr + "_f").slice(0, 6);
+      const judges = seededShuffle(QUESTION_BANK.filter(q => q.type === "judge"), seedStr + "_j").slice(0, 6);
+      return [...choices, ...fills, ...judges].map(q => q.id);
+    }
+
+    function ensureQuizSession(key, mode, forceNew = false) {
+      if (!forceNew && state.dailyQuizzes[key] && state.dailyQuizzes[key].questionIds.length) {
+        return state.dailyQuizzes[key];
+      }
+      let qIds = [];
+      if (mode === "daily") {
+        const seed = forceNew ? key + "_" + Date.now() : key;
+        qIds = generateDaily20Ids(seed);
+      } else if (mode.startsWith("chapter_")) {
+        const ch = Number(mode.split("_")[1]);
+        qIds = QUESTION_BANK.filter(q => q.chapter === ch).map(q => q.id);
+      } else if (mode === "mistakes") {
+        qIds = Object.keys(state.mistakes).filter(id => !state.mistakes[id].mastered);
+      }
+      state.dailyQuizzes[key] = {
+        questionIds: qIds,
+        answers: {},
+        checked: {},
+        submitted: false
+      };
+      saveState();
+      return state.dailyQuizzes[key];
+    }
+
+    function recordMistake(qId, wrongAnswer) {
+      const existing = state.mistakes[qId];
+      if (existing) {
+        existing.wrongCount = (existing.wrongCount || 1) + 1;
+        existing.lastWrongAnswer = wrongAnswer;
+        existing.mastered = false;
+        existing.updatedAt = getTodayDateStr();
+      } else {
+        state.mistakes[qId] = {
+          wrongCount: 1,
+          lastWrongAnswer: wrongAnswer,
+          reason: "未标注",
+          note: "",
+          mastered: false,
+          updatedAt: getTodayDateStr()
+        };
+      }
+      saveState();
+      updateHeaderKPIs();
+    }
+
+    function renderQuizTab() {
+      const session = ensureQuizSession(currentQuizKey, currentQuizMode, false);
+      const questions = session.questionIds.map(id => QUESTION_BANK.find(q => q.id === id)).filter(Boolean);
+
+      // Update headings
+      const titleEl = document.getElementById("quiz-title-heading");
+      const badgeEl = document.getElementById("quiz-mode-badge");
+      if (currentQuizMode === "daily") {
+        titleEl.textContent = "今日二十题（8选择 + 6填空 + 6判断）";
+        badgeEl.textContent = "每日综合卷";
+      } else if (currentQuizMode === "mistakes") {
+        titleEl.textContent = `错题专项重练（共 ${questions.length} 题）`;
+        badgeEl.textContent = "错题清零模式";
+      } else {
+        const chId = Number(currentQuizMode.split("_")[1]);
+        titleEl.textContent = `${CHAPTERS[chId].name}专项练习（共 ${questions.length} 题）`;
+        badgeEl.textContent = "章节专项";
+      }
+
+      // Score banner
+      const scoreBanner = document.getElementById("quiz-score-banner");
+      if (session.submitted && questions.length > 0) {
+        const correctCnt = questions.filter(q => isQuestionCorrect(q, session.answers[q.id])).length;
+        const pct = Math.round((correctCnt / questions.length) * 100);
+        document.getElementById("quiz-score-text").textContent = `${correctCnt} / ${questions.length} 题正确 (${pct}%)`;
+        scoreBanner.classList.remove("hidden");
+      } else {
+        scoreBanner.classList.add("hidden");
+      }
+
+      // Navigator grid
+      const answeredCount = questions.filter(q => String(session.answers[q.id] || "").trim() !== "").length;
+      document.getElementById("quiz-answered-counter").textContent = `已答 ${answeredCount}/${questions.length}`;
+      const navGrid = document.getElementById("quiz-nav-grid");
+      navGrid.innerHTML = questions.map((q, idx) => {
+        const ans = session.answers[q.id];
+        const hasAns = String(ans || "").trim() !== "";
+        const isChecked = session.submitted || session.checked[q.id];
+        let cls = "bg-slate-100 text-slate-600 hover:bg-slate-200";
+        if (isChecked) {
+          cls = isQuestionCorrect(q, ans) ? "bg-emerald-500 text-white" : "bg-rose-500 text-white";
+        } else if (hasAns) {
+          cls = "bg-indigo-600 text-white";
+        }
+        return `<button data-jump-q="${q.id}" class="h-8 rounded-lg text-xs font-bold transition ${cls}">${idx + 1}</button>`;
+      }).join("");
+
+      navGrid.querySelectorAll("[data-jump-q]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const target = document.getElementById("qcard-" + btn.dataset.jumpQ);
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+      });
+
+      // Question cards
+      const container = document.getElementById("quiz-questions-container");
+      if (!questions.length) {
+        container.innerHTML = `<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">当前模式暂无题目，请切换回“每日综合 20 题”。</div>`;
+        return;
+      }
+
+      const LETTERS = ["A", "B", "C", "D"];
+      container.innerHTML = questions.map((q, idx) => {
+        const userAns = session.answers[q.id] ?? "";
+        const isChecked = session.submitted || !!session.checked[q.id];
+        const correct = isChecked ? isQuestionCorrect(q, userAns) : false;
+        const inMistakes = !!state.mistakes[q.id] && !state.mistakes[q.id].mastered;
+
+        let inputArea = "";
+        if (q.type === "choice") {
+          inputArea = `<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-3">` + q.options.map((opt, oi) => {
+            const letter = LETTERS[oi];
+            const selected = userAns === letter;
+            let optCls = "border-slate-200 bg-white hover:border-indigo-300 text-slate-800";
+            if (isChecked) {
+              if (letter === q.answer) optCls = "border-emerald-500 bg-emerald-50 text-emerald-900 font-semibold";
+              else if (selected && letter !== q.answer) optCls = "border-rose-400 bg-rose-50 text-rose-800";
+            } else if (selected) {
+              optCls = "border-indigo-600 bg-indigo-50 text-indigo-900 font-semibold";
+            }
+            return `
+              <button type="button" data-q-choice="${q.id}" data-val="${letter}" class="text-left px-3.5 py-2.5 rounded-xl border text-sm transition flex items-center gap-2 ${optCls}">
+                <span class="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold flex items-center justify-center shrink-0">${letter}</span>
+                <span class="math-expr">${opt}</span>
+              </button>
+            `;
+          }).join("") + `</div>`;
+        } else if (q.type === "fill") {
+          inputArea = `
+            <div class="mt-3 space-y-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <input id="fill-input-${q.id}" data-q-fill="${q.id}" type="text" value="${String(userAns).replace(/"/g, '&quot;')}" placeholder="输入答案（如 1/2、e-1、π/2、3e^x）" class="flex-1 min-w-[200px] px-3.5 py-2 rounded-xl border ${isChecked ? (correct ? "border-emerald-500 bg-emerald-50" : "border-rose-400 bg-rose-50") : "border-slate-300 bg-white"} text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                ${["π", "e", "√", "^", "/", "-", "∞"].map(sym => `<button type="button" data-sym="${sym}" data-target="fill-input-${q.id}" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-mono text-slate-700">${sym}</button>`).join("")}
+              </div>
+            </div>
+          `;
+        } else if (q.type === "judge") {
+          inputArea = `
+            <div class="grid grid-cols-2 gap-3 mt-3 max-w-sm">
+              ${[{ v: "true", label: "✓ 正确" }, { v: "false", label: "✕ 错误" }].map(opt => {
+                const selected = userAns === opt.v;
+                let cls = "border-slate-200 bg-white hover:border-indigo-300 text-slate-700";
+                if (isChecked) {
+                  if (opt.v === q.answer) cls = "border-emerald-500 bg-emerald-50 text-emerald-800 font-bold";
+                  else if (selected && opt.v !== q.answer) cls = "border-rose-400 bg-rose-50 text-rose-700";
+                } else if (selected) {
+                  cls = "border-indigo-600 bg-indigo-50 text-indigo-800 font-bold";
+                }
+                return `<button type="button" data-q-judge="${q.id}" data-val="${opt.v}" class="py-2.5 rounded-xl border text-sm font-medium transition ${cls}">${opt.label}</button>`;
+              }).join("")}
+            </div>
+          `;
+        }
+
+        const relCourse = COURSES.find(c => c.id === q.videoId);
+        return `
+          <div id="qcard-${q.id}" class="bg-white rounded-2xl border ${isChecked ? (correct ? "border-emerald-200" : "border-rose-200") : "border-slate-200"} p-4 sm:p-5 shadow-sm">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="px-2 py-0.5 rounded-lg bg-slate-900 text-white text-xs font-bold">第 ${idx + 1} 题</span>
+                <span class="px-2 py-0.5 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-semibold">${getTypeLabel(q.type)}</span>
+                <span class="text-xs text-slate-500">${CHAPTERS[q.chapter].short} · ${q.topic}</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" data-q-check-single="${q.id}" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-indigo-50 hover:text-indigo-700 text-xs font-semibold text-slate-600 transition">
+                  ${isChecked ? "已判题" : "核对本题"}
+                </button>
+                <button type="button" data-q-collect="${q.id}" class="px-2.5 py-1 rounded-lg text-xs font-semibold transition ${inMistakes ? "bg-rose-50 text-rose-600 border border-rose-200" : "bg-slate-100 hover:bg-rose-50 hover:text-rose-600 text-slate-600"}">
+                  ${inMistakes ? "已在错题本" : "+ 收录错题"}
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-3 text-sm sm:text-base font-medium text-slate-900 leading-relaxed math-expr">${q.stem}</div>
+            ${inputArea}
+
+            ${isChecked ? `
+              <div class="mt-4 p-3.5 rounded-xl ${correct ? "bg-emerald-50 border border-emerald-200" : "bg-rose-50 border border-rose-200"} text-xs sm:text-sm space-y-1.5">
+                <div class="font-bold ${correct ? "text-emerald-800" : "text-rose-800"} flex items-center justify-between flex-wrap gap-2">
+                  <span>${correct ? "✓ 回答正确！" : `✕ 回答错误 · 正确答案：${formatDisplayAnswer(q, q.answer)}`}</span>
+                  ${relCourse ? `<span class="text-xs font-medium text-indigo-700">对应网课：[${relCourse.id}] ${relCourse.title}</span>` : ""}
+                </div>
+                <div class="text-slate-700 leading-relaxed"><strong>解析：</strong>${q.explanation}</div>
+              </div>
+            ` : ""}
+          </div>
+        `;
+      }).join("");
+
+      // Bind Choice buttons
+      container.querySelectorAll("[data-q-choice]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const qId = btn.dataset.qChoice;
+          session.answers[qId] = btn.dataset.val;
+          saveState();
+          updateHeaderKPIs();
+          renderQuizTab();
+        });
+      });
+
+      // Bind Judge buttons
+      container.querySelectorAll("[data-q-judge]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const qId = btn.dataset.qJudge;
+          session.answers[qId] = btn.dataset.val;
+          saveState();
+          updateHeaderKPIs();
+          renderQuizTab();
+        });
+      });
+
+      // Bind Fill inputs
+      container.querySelectorAll("[data-q-fill]").forEach(inp => {
+        inp.addEventListener("input", () => {
+          const qId = inp.dataset.qFill;
+          session.answers[qId] = inp.value;
+          saveState();
+          updateHeaderKPIs();
+          // Update answered counter & nav pill without losing focus
+          const answeredNow = questions.filter(q => String(session.answers[q.id] || "").trim() !== "").length;
+          document.getElementById("quiz-answered-counter").textContent = `已答 ${answeredNow}/${questions.length}`;
+        });
+      });
+
+      // Bind math symbol helper buttons
+      container.querySelectorAll("[data-sym]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const inp = document.getElementById(btn.dataset.target);
+          if (!inp) return;
+          inp.value = (inp.value || "") + btn.dataset.sym;
+          inp.dispatchEvent(new Event("input"));
+          inp.focus();
+        });
+      });
+
+      // Bind Single Check buttons
+      container.querySelectorAll("[data-q-check-single]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const qId = btn.dataset.qCheckSingle;
+          const q = QUESTION_BANK.find(item => item.id === qId);
+          session.checked[qId] = true;
+          const userAns = session.answers[qId];
+          if (!isQuestionCorrect(q, userAns)) {
+            recordMistake(qId, formatDisplayAnswer(q, userAns));
+            showToast("已自动收录至错题集", "warn");
+          } else {
+            showToast("回答正确！", "success");
+          }
+          saveState();
+          renderQuizTab();
+        });
+      });
+
+      // Bind Manual Collect buttons
+      container.querySelectorAll("[data-q-collect]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const qId = btn.dataset.qCollect;
+          const q = QUESTION_BANK.find(item => item.id === qId);
+          recordMistake(qId, formatDisplayAnswer(q, session.answers[qId]));
+          showToast("已手动收录到错题集", "info");
+          renderQuizTab();
+        });
+      });
+
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 9. TAB 4: MISTAKE BOOK & ERROR ANALYSIS
+    // =========================================================================
+    function renderMistakesTab() {
+      const allEntries = Object.entries(state.mistakes).map(([qId, meta]) => {
+        const q = QUESTION_BANK.find(item => item.id === qId);
+        return q ? { q, meta } : null;
+      }).filter(Boolean);
+
+      const pendingEntries = allEntries.filter(e => !e.meta.mastered);
+      const masteredEntries = allEntries.filter(e => e.meta.mastered);
+
+      document.getElementById("ma-total").textContent = allEntries.length;
+      document.getElementById("ma-pending").textContent = pendingEntries.length;
+      document.getElementById("ma-mastered").textContent = masteredEntries.length;
+
+      // Chapter distribution (count pending + all)
+      const chCounts = { 1: 0, 2: 0, 3: 0, 4: 0 };
+      const chPending = { 1: 0, 2: 0, 3: 0, 4: 0 };
+      allEntries.forEach(e => {
+        chCounts[e.q.chapter]++;
+        if (!e.meta.mastered) chPending[e.q.chapter]++;
+      });
+
+      let weakestCh = null;
+      let maxVal = 0;
+      [1, 2, 3, 4].forEach(ch => {
+        if (chPending[ch] > maxVal) {
+          maxVal = chPending[ch];
+          weakestCh = ch;
+        }
+      });
+      document.getElementById("ma-weakest").textContent = weakestCh ? CHAPTERS[weakestCh].short : "暂无待攻克错题";
+
+      // Render Charts
+      const chCtx = document.getElementById("chart-chapter-mistakes").getContext("2d");
+      if (chapterChart) chapterChart.destroy();
+      chapterChart = new Chart(chCtx, {
+        type: "bar",
+        data: {
+          labels: ["函数极限连续", "一元微分学", "一元积分学", "常微分方程"],
+          datasets: [
+            {
+              label: "待攻克",
+              data: [chPending[1], chPending[2], chPending[3], chPending[4]],
+              backgroundColor: "#f43f5e",
+              borderRadius: 6
+            },
+            {
+              label: "已掌握",
+              data: [
+                chCounts[1] - chPending[1],
+                chCounts[2] - chPending[2],
+                chCounts[3] - chPending[3],
+                chCounts[4] - chPending[4]
+              ],
+              backgroundColor: "#10b981",
+              borderRadius: 6
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { stacked: true, grid: { display: false } },
+            y: { stacked: true, beginAtZero: true, ticks: { stepSize: 1 } }
+          },
+          plugins: { legend: { position: "bottom" } }
+        }
+      });
+
+      const typeCounts = { choice: 0, fill: 0, judge: 0 };
+      allEntries.forEach(e => { typeCounts[e.q.type]++; });
+      const typeCtx = document.getElementById("chart-type-mistakes").getContext("2d");
+      if (typeChart) typeChart.destroy();
+      typeChart = new Chart(typeCtx, {
+        type: "doughnut",
+        data: {
+          labels: ["选择题", "填空题", "判断题"],
+          datasets: [{
+            data: allEntries.length ? [typeCounts.choice, typeCounts.fill, typeCounts.judge] : [1, 1, 1],
+            backgroundColor: allEntries.length ? ["#4f46e5", "#f59e0b", "#0ea5e9"] : ["#e2e8f0", "#e2e8f0", "#e2e8f0"],
+            borderWidth: 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: "bottom" },
+            tooltip: { enabled: allEntries.length > 0 }
+          }
+        }
+      });
+
+      // Dynamic recommendations linking to Quark Pan courses
+      const recEl = document.getElementById("ma-recommendations");
+      if (!pendingEntries.length) {
+        recEl.innerHTML = `<div class="p-3 rounded-xl bg-slate-50 text-xs text-slate-500 leading-relaxed">目前没有待攻克错题！前往「每日二十题」刷题后，系统会自动分析你的薄弱章节并精准匹配夸克网盘回看课程。</div>`;
+      } else {
+        const videoHits = {};
+        pendingEntries.forEach(e => {
+          videoHits[e.q.videoId] = (videoHits[e.q.videoId] || 0) + (e.meta.wrongCount || 1);
+        });
+        const topVideos = Object.entries(videoHits)
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 3)
+          .map(([vid, weight]) => ({ course: COURSES.find(c => c.id === vid), weight }))
+          .filter(x => x.course);
+
+        recEl.innerHTML = topVideos.map(item => `
+          <div class="p-2.5 rounded-xl bg-amber-50 border border-amber-200/80 text-xs">
+            <div class="font-bold text-amber-900">建议回看：[${item.course.id}] ${item.course.title}</div>
+            <div class="text-amber-800/80 mt-0.5 flex items-center justify-between">
+              <span>关联错题累计出错 ${item.weight} 次</span>
+              <a href="${QUARK_URL}" target="_blank" rel="noopener noreferrer" class="text-indigo-700 font-semibold hover:underline">去夸克看 →</a>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      // Filter Mistake List
+      const fCh = document.getElementById("mf-chapter").value;
+      const fType = document.getElementById("mf-type").value;
+      const fStatus = document.getElementById("mf-status").value;
+      const fReason = document.getElementById("mf-reason").value;
+
+      const filtered = allEntries.filter(({ q, meta }) => {
+        if (fCh !== "all" && String(q.chapter) !== fCh) return false;
+        if (fType !== "all" && q.type !== fType) return false;
+        if (fStatus === "pending" && meta.mastered) return false;
+        if (fStatus === "mastered" && !meta.mastered) return false;
+        if (fReason !== "all" && (meta.reason || "未标注") !== fReason) return false;
+        return true;
+      });
+
+      document.getElementById("mf-count-label").textContent = `共 ${filtered.length} 题`;
+
+      const listEl = document.getElementById("mistakes-list-container");
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">当前筛选条件下暂无错题。</div>`;
+        lucide.createIcons();
+        return;
+      }
+
+      const REASONS = ["未标注", "概念不清", "计算失误", "公式遗忘", "思路卡壳"];
+      listEl.innerHTML = filtered.map(({ q, meta }) => {
+        const relCourse = COURSES.find(c => c.id === q.videoId);
+        return `
+          <div class="bg-white rounded-2xl border ${meta.mastered ? "border-emerald-200" : "border-rose-200"} p-4 sm:p-5 shadow-sm space-y-3">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="px-2 py-0.5 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-semibold">${getTypeLabel(q.type)}</span>
+                <span class="text-xs font-medium text-slate-600">${CHAPTERS[q.chapter].short} · ${q.topic}</span>
+                <span class="px-2 py-0.5 rounded-full bg-rose-50 text-rose-600 text-[11px] font-bold">错 ${meta.wrongCount || 1} 次</span>
+                ${meta.mastered ? '<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[11px] font-bold">✓ 已掌握</span>' : ""}
+              </div>
+              <div class="flex items-center gap-2">
+                <button data-m-toggle-master="${q.id}" class="px-3 py-1 rounded-xl text-xs font-semibold transition ${meta.mastered ? "bg-slate-100 text-slate-600 hover:bg-slate-200" : "bg-emerald-600 text-white hover:bg-emerald-700"}">
+                  ${meta.mastered ? "移回待攻克" : "标记已掌握"}
+                </button>
+                <button data-m-delete="${q.id}" class="p-1.5 rounded-lg hover:bg-rose-50 text-slate-400 hover:text-rose-600" title="删除此错题">
+                  <i data-lucide="trash-2" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="text-sm sm:text-base font-medium text-slate-900 math-expr">${q.stem}</div>
+            ${q.type === "choice" ? `<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs text-slate-600">${q.options.map((o, i) => `<div class="px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-100 math-expr">${["A","B","C","D"][i]}. ${o}</div>`).join("")}</div>` : ""}
+
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs sm:text-sm space-y-1">
+              <div class="flex flex-wrap gap-x-4 gap-y-1">
+                <span class="text-rose-600 font-semibold">最近错答：${meta.lastWrongAnswer || "未作答"}</span>
+                <span class="text-emerald-700 font-semibold">正确答案：${formatDisplayAnswer(q, q.answer)}</span>
+                ${relCourse ? `<span class="text-indigo-700 font-medium">回看课程：[${relCourse.id}] ${relCourse.title}</span>` : ""}
+              </div>
+              <div class="text-slate-700 pt-1"><strong>解析：</strong>${q.explanation}</div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center gap-2 pt-1">
+              <div class="flex items-center gap-1.5 shrink-0">
+                <span class="text-xs text-slate-500">错因归类：</span>
+                <select data-m-reason="${q.id}" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs text-slate-700">
+                  ${REASONS.map(r => `<option value="${r}" ${(meta.reason || "未标注") === r ? "selected" : ""}>${r}</option>`).join("")}
+                </select>
+              </div>
+              <input data-m-note="${q.id}" type="text" value="${String(meta.note || "").replace(/"/g, '&quot;')}" placeholder="写一句防踩坑笔记（自动保存）..." class="flex-1 px-3 py-1.5 rounded-lg border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // Bind mistake controls
+      listEl.querySelectorAll("[data-m-toggle-master]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.mToggleMaster;
+          state.mistakes[id].mastered = !state.mistakes[id].mastered;
+          saveState();
+          updateHeaderKPIs();
+          renderMistakesTab();
+          showToast(state.mistakes[id].mastered ? "已标记为掌握！" : "已移回待攻克列表", "success");
+        });
+      });
+
+      listEl.querySelectorAll("[data-m-delete]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.mDelete;
+          delete state.mistakes[id];
+          saveState();
+          updateHeaderKPIs();
+          renderMistakesTab();
+          showToast("已从错题集移除", "info");
+        });
+      });
+
+      listEl.querySelectorAll("[data-m-reason]").forEach(sel => {
+        sel.addEventListener("change", () => {
+          state.mistakes[sel.dataset.mReason].reason = sel.value;
+          saveState();
+        });
+      });
+
+      listEl.querySelectorAll("[data-m-note]").forEach(inp => {
+        inp.addEventListener("change", () => {
+          state.mistakes[inp.dataset.mNote].note = inp.value;
+          saveState();
+          showToast("错题笔记已保存", "info");
+        });
+      });
+
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 10. TAB SWITCHING & GLOBAL EVENT BINDINGS
+    // =========================================================================
+    function switchTab(tabName) {
+      activeTab = tabName;
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === tabName);
+      });
+      document.querySelectorAll(".mobile-tab-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === tabName);
+      });
+      document.querySelectorAll(".tab-panel").forEach(panel => {
+        panel.classList.toggle("hidden", panel.id !== "panel-" + tabName);
+      });
+      if (tabName === "courses") renderCoursesTab();
+      if (tabName === "checkin") renderCheckInTab();
+      if (tabName === "quiz") renderQuizTab();
+      if (tabName === "mistakes") renderMistakesTab();
+    }
+
+    function bindGlobalEvents() {
+      // Main tabs
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+      });
+      document.querySelectorAll(".mobile-tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          switchTab(btn.dataset.tab);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+
+      const a2hsModal = document.getElementById("a2hs-modal");
+      document.getElementById("open-a2hs-modal").addEventListener("click", () => {
+        a2hsModal.classList.remove("hidden");
+        a2hsModal.classList.add("flex");
+      });
+      document.getElementById("close-a2hs-modal").addEventListener("click", () => {
+        a2hsModal.classList.add("hidden");
+        a2hsModal.classList.remove("flex");
+      });
+
+      // Course view toggles & filters
+      document.getElementById("toggle-hide-non-math1").addEventListener("change", e => {
+        state.hideNonMath1 = e.target.checked;
+        saveState();
+        updateHeaderKPIs();
+        renderCoursesTab();
+      });
+
+      document.getElementById("view-schedule-btn").addEventListener("click", () => {
+        courseViewMode = "schedule";
+        document.getElementById("view-schedule-btn").className = "px-3.5 py-1.5 rounded-lg text-sm font-semibold bg-white text-indigo-700 shadow-sm transition";
+        document.getElementById("view-chapter-btn").className = "px-3.5 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition";
+        renderCoursesTab();
+      });
+
+      document.getElementById("view-chapter-btn").addEventListener("click", () => {
+        courseViewMode = "chapter";
+        document.getElementById("view-chapter-btn").className = "px-3.5 py-1.5 rounded-lg text-sm font-semibold bg-white text-indigo-700 shadow-sm transition";
+        document.getElementById("view-schedule-btn").className = "px-3.5 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition";
+        renderCoursesTab();
+      });
+
+      document.getElementById("course-search-input").addEventListener("input", renderCoursesTab);
+      document.getElementById("course-status-filter").addEventListener("change", renderCoursesTab);
+
+      // Check-in controls
+      document.querySelectorAll(".mood-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedMood = btn.dataset.mood;
+          renderCheckInTab();
+        });
+      });
+
+      document.getElementById("btn-submit-checkin").addEventListener("click", () => {
+        const today = getTodayDateStr();
+        const note = document.getElementById("checkin-note-input").value.trim();
+        const coursesDoneCount = getActiveCourses().filter(c => state.completedCourses[c.id]).length;
+        const todayQuiz = state.dailyQuizzes["daily_" + today];
+        const quizDoneCount = todayQuiz ? Object.keys(todayQuiz.answers || {}).filter(k => String(todayQuiz.answers[k] || "").trim() !== "").length : 0;
+        const now = new Date();
+        const timeStr = `${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
+
+        state.checkIns[today] = {
+          mood: selectedMood,
+          note,
+          coursesDoneCount,
+          quizDoneCount,
+          time: timeStr
+        };
+        saveState();
+        updateHeaderKPIs();
+        renderCheckInTab();
+        showToast("今日打卡成功！继续加油！", "success");
+      });
+
+      // Quiz controls
+      document.getElementById("quiz-chapter-select").addEventListener("change", e => {
+        const val = e.target.value;
+        if (val === "daily") {
+          currentQuizMode = "daily";
+          currentQuizKey = "daily_" + getTodayDateStr();
+        } else {
+          currentQuizMode = "chapter_" + val;
+          currentQuizKey = "chapter_" + val;
+        }
+        renderQuizTab();
+      });
+
+      document.getElementById("btn-shuffle-quiz").addEventListener("click", () => {
+        if (currentQuizMode === "mistakes") {
+          currentQuizMode = "daily";
+          currentQuizKey = "daily_" + getTodayDateStr();
+          document.getElementById("quiz-chapter-select").value = "daily";
+        }
+        ensureQuizSession(currentQuizKey, currentQuizMode, true);
+        renderQuizTab();
+        showToast("已为你生成一组新题目！", "info");
+      });
+
+      document.getElementById("btn-submit-all-quiz").addEventListener("click", () => {
+        const session = ensureQuizSession(currentQuizKey, currentQuizMode, false);
+        const questions = session.questionIds.map(id => QUESTION_BANK.find(q => q.id === id)).filter(Boolean);
+        session.submitted = true;
+        let wrongCnt = 0;
+        questions.forEach(q => {
+          session.checked[q.id] = true;
+          if (!isQuestionCorrect(q, session.answers[q.id])) {
+            wrongCnt++;
+            recordMistake(q.id, formatDisplayAnswer(q, session.answers[q.id]));
+          } else if (currentQuizMode === "mistakes" && state.mistakes[q.id]) {
+            state.mistakes[q.id].mastered = true;
+          }
+        });
+        saveState();
+        updateHeaderKPIs();
+        renderQuizTab();
+        showToast(wrongCnt > 0 ? `已交卷！${wrongCnt} 道错题已自动收录至错题集` : "太棒了！全部回答正确！", wrongCnt > 0 ? "warn" : "success");
+      });
+
+      document.getElementById("btn-goto-mistakes").addEventListener("click", () => switchTab("mistakes"));
+      document.getElementById("btn-retry-quiz").addEventListener("click", () => {
+        const session = state.dailyQuizzes[currentQuizKey];
+        if (session) {
+          session.answers = {};
+          session.checked = {};
+          session.submitted = false;
+          saveState();
+          updateHeaderKPIs();
+          renderQuizTab();
+          showToast("已重置本组题目，可重新作答", "info");
+        }
+      });
+
+      // Mistake filters & practice mistakes
+      ["mf-chapter", "mf-type", "mf-status", "mf-reason"].forEach(id => {
+        document.getElementById(id).addEventListener("change", renderMistakesTab);
+      });
+
+      document.getElementById("btn-practice-mistakes").addEventListener("click", () => {
+        const pendingIds = Object.keys(state.mistakes).filter(id => !state.mistakes[id].mastered);
+        if (!pendingIds.length) {
+          showToast("当前没有待攻克的错题，去刷每日二十题吧！", "info");
+          return;
+        }
+        currentQuizMode = "mistakes";
+        currentQuizKey = "mistakes_session";
+        ensureQuizSession(currentQuizKey, "mistakes", true);
+        switchTab("quiz");
+        showToast(`已开启错题专项重练（共 ${pendingIds.length} 题）`, "info");
+      });
+
+      // Backup modal
+      const modal = document.getElementById("backup-modal");
+      document.getElementById("open-backup-modal").addEventListener("click", () => {
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+        document.getElementById("reset-confirm-box").classList.add("hidden");
+      });
+      document.getElementById("close-backup-modal").addEventListener("click", () => {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      });
+      document.getElementById("btn-export-json").addEventListener("click", () => {
+        const area = document.getElementById("backup-json-area");
+        area.value = JSON.stringify(state, null, 2);
+        area.select();
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(area.value);
+          } else {
+            document.execCommand("copy");
+          }
+        } catch (e) {
+          document.execCommand("copy");
+        }
+        showToast("已导出并复制学习数据 JSON", "success");
+      });
+      document.getElementById("btn-import-json").addEventListener("click", () => {
+        const raw = document.getElementById("backup-json-area").value.trim();
+        if (!raw) {
+          showToast("请先粘贴备份的 JSON 内容", "warn");
+          return;
+        }
+        try {
+          const parsed = JSON.parse(raw);
+          state = Object.assign(defaultState(), parsed);
+          saveState();
+          updateHeaderKPIs();
+          switchTab(activeTab);
+          modal.classList.add("hidden");
+          modal.classList.remove("flex");
+          showToast("学习数据已成功恢复！", "success");
+        } catch (e) {
+          showToast("JSON 格式无效，请检查后重试", "error");
+        }
+      });
+      document.getElementById("btn-reset-confirm-toggle").addEventListener("click", () => {
+        document.getElementById("reset-confirm-box").classList.remove("hidden");
+      });
+      document.getElementById("btn-reset-cancel").addEventListener("click", () => {
+        document.getElementById("reset-confirm-box").classList.add("hidden");
+      });
+      document.getElementById("btn-reset-execute").addEventListener("click", () => {
+        state = defaultState();
+        saveState();
+        updateHeaderKPIs();
+        switchTab(activeTab);
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+        showToast("已清空并重置所有学习记录", "info");
+      });
+    }
+
+    // =========================================================================
+    // 11. BOOTSTRAP
+    // =========================================================================
+    window.addEventListener("DOMContentLoaded", () => {
+      bindGlobalEvents();
+      updateCountdown();
+      if (countdownTimer) clearInterval(countdownTimer);
+      countdownTimer = setInterval(updateCountdown, 1000);
+      updateHeaderKPIs();
+      renderCoursesTab();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
